@@ -1,0 +1,1121 @@
+{
+  "scholarships": [
+    {
+      "id": "hcdp",
+      "name": {
+        "en": "Human Capacity Development Program (HCDP)",
+        "ku": "بەرنامەی پەرەپێدانی توانای مرۆیی (HCDP)",
+        "ar": "برنامج تنمية القدرات البشرية (HCDP)"
+      },
+      "provider": {
+        "en": "Kurdistan Regional Government – Ministry of Higher Education and Scientific Research",
+        "ku": "حکومەتی هەرێمی کوردستان- وەزارەتی خوێندنی باڵا و توێژینەوەی زانستی",
+        "ar": "حكومة إقليم كردستان – وزارة التعليم العالي والبحث العلمي"
+      },
+      "studyDestination": {
+        "en": "International universities",
+        "ku": "زانکۆ نێودەوڵەتییەکان",
+        "ar": "جامعات عالمية"
+      },
+      "level": [
+        "masters",
+        "phd"
+      ],
+      "fundingType": "fully_funded",
+      "description": {
+        "en": "A major Kurdistan Region government scholarship launched in 2010 to fund talented students for Master's and PhD study abroad and build highly skilled professionals for the region.",
+        "ku": "سکۆلەرشیپێکی گەورەی حکومەتی هەرێمی کوردستان لە ساڵی 2010 دەستیپێکرد بۆ دابینکردنی بودجە بۆ خوێندکارە بەتواناکان بۆ خوێندنی ماستەر و دکتۆرا لە دەرەوەی وڵات و بنیاتنانی پیشەیی لێهاتووی بەرز بۆ هەرێم.",
+        "ar": "تم إطلاق منحة دراسية كبرى من حكومة إقليم كردستان في عام 2010 لتمويل الطلاب الموهوبين لدراسة الماجستير والدكتوراه في الخارج وبناء مهنيين ذوي مهارات عالية للمنطقة."
+      },
+      "eligibility": {
+        "en": [
+          "Resident or citizen of the Kurdistan Region of Iraq",
+          "Bachelor's degree for Master's applicants or Master's degree for PhD applicants",
+          "Meet ministry academic merit requirements",
+          "English language certificate such as IELTS or equivalent",
+          "Admission offer from a recognized international university"
+        ],
+        "ku": [
+          "دانیشتوو یان هاوڵاتی هەرێمی کوردستانی عێراق",
+          "بڕوانامەی بەکالۆریۆس بۆ خوازیارانی ماستەر یان ماستەر بۆ خوازیارانی دکتۆرا",
+          "مەرجەکانی شایستەیی ئەکادیمی وەزارەت جێبەجێ بکە",
+          "بڕوانامەی زمانی ئینگلیزی وەک IELTS یان هاوتای",
+          "ئۆفەری وەرگرتن لە زانکۆیەکی نێودەوڵەتی دانپێدانراو"
+        ],
+        "ar": [
+          "مقيم أو مواطن في إقليم كردستان العراق",
+          "درجة البكالوريوس للمتقدمين لدرجة الماجستير أو درجة الماجستير للمتقدمين لدرجة الدكتوراه",
+          "تلبية متطلبات الجدارة الأكاديمية بالوزارة",
+          "شهادة اللغة الإنجليزية مثل IELTS أو ما يعادلها",
+          "عرض القبول من جامعة دولية معترف بها"
+        ]
+      },
+      "priority": {
+        "en": [
+          "STEM and strategic fields",
+          "Applicants accepted by strong international universities",
+          "Strong English proficiency",
+          "Potential to contribute to development in Kurdistan after graduation"
+        ],
+        "ku": [
+          "STEM و بوارە ستراتیژییەکان",
+          "ئەو پێشکەشکارانەی کە لەلایەن زانکۆ نێودەوڵەتییە بەهێزەکانەوە وەرگیراون",
+          "شارەزایی بەهێزی زمانی ئینگلیزی",
+          "توانای بەشداریکردن لە گەشەپێدان لە کوردستان دوای تەواوکردنی خوێندن"
+        ],
+        "ar": [
+          "STEM والمجالات الاستراتيجية",
+          "المتقدمون مقبولون من جامعات عالمية قوية",
+          "إجادة اللغة الإنجليزية بشكل قوي",
+          "القدرة على المساهمة في التنمية في كردستان بعد التخرج"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Tuition fees",
+          "Monthly living stipend",
+          "Health insurance",
+          "Travel expenses",
+          "Language preparation before degree start"
+        ],
+        "ku": [
+          "کرێی خوێندن",
+          "مانگانە یارمەتی ژیانی",
+          "بیمەی تەندروستی",
+          "خەرجی سەفەر",
+          "ئامادەکاری زمان پێش دەستپێکردنی بڕوانامە"
+        ],
+        "ar": [
+          "الرسوم الدراسية",
+          "راتب المعيشة الشهري",
+          "التأمين الصحي",
+          "نفقات السفر",
+          "التحضير اللغوي قبل بدء الدراسة"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "National or civil status ID",
+          "Passport",
+          "Academic transcripts and certificates",
+          "University admission offer",
+          "English language certificate",
+          "CV",
+          "Support or sponsorship letters",
+          "Personal information and contact forms"
+        ],
+        "ku": [
+          "ناسنامەی باری نیشتمانی یان مەدەنی",
+          "پاسپۆرت",
+          "وەرگێڕان و بڕوانامەی ئەکادیمی",
+          "ئۆفەری وەرگرتن لە زانکۆ",
+          "بڕوانامەی زمانی ئینگلیزی",
+          "سی ڤی",
+          "نامەی پشتگیری یان سپۆنسەری",
+          "زانیاری کەسی و فۆڕمی پەیوەندیکردن"
+        ],
+        "ar": [
+          "بطاقة الأحوال الوطنية أو المدنية",
+          "جواز سفر",
+          "النصوص والشهادات الأكاديمية",
+          "عرض القبول الجامعي",
+          "شهادة اللغة الإنجليزية",
+          "السيرة الذاتية",
+          "خطابات الدعم أو الرعاية",
+          "المعلومات الشخصية ونماذج الاتصال"
+        ]
+      },
+      "whenToApply": {
+        "en": "Applications open when the ministry announces a new round.",
+        "ku": "داواکاریەکان کاتێک دەکرێنەوە کە وەزارەت خولێکی نوێ ڕادەگەیەنێت.",
+        "ar": "يتم فتح الطلبات عندما تعلن الوزارة عن جولة جديدة."
+      },
+      "website": "https://mhe-krg.org"
+    },
+    {
+      "id": "baldar",
+      "name": {
+        "en": "Baldar Scholarship Program",
+        "ku": "پرۆگرامی سکۆلەرشیپی باڵدار",
+        "ar": "برنامج بالدار للمنح الدراسية"
+      },
+      "provider": {
+        "en": "University of Kurdistan Hewlêr and local sponsors",
+        "ku": "زانکۆی کوردستان هەولێر و سپۆنسەرە ناوخۆییەکان",
+        "ar": "جامعة كوردستان اربيل والجهات الراعية المحلية"
+      },
+      "studyDestination": {
+        "en": "Master's study abroad",
+        "ku": "خوێندنی ماستەر لە دەرەوەی وڵات",
+        "ar": "دراسة الماجستير في الخارج"
+      },
+      "level": [
+        "masters"
+      ],
+      "fundingType": "sponsor_funded",
+      "description": {
+        "en": "A scholarship initiative launched in 2025 to support talented Kurdish students pursuing Master's degrees abroad.",
+        "ku": "دەستپێشخەرییەکی سکۆلەرشیپ لە ساڵی ٢٠٢٥ دەستیپێکرد بۆ پاڵپشتیکردنی خوێندکارە بەتواناکانی کورد کە لە دەرەوەی وڵات بڕوانامەی ماستەر بەدەستدەهێنن.",
+        "ar": "مبادرة للمنح الدراسية تم إطلاقها في عام 2025 لدعم الطلاب الأكراد الموهوبين الذين يسعون للحصول على درجة الماجستير في الخارج."
+      },
+      "eligibility": {
+        "en": [
+          "Kurdish student from the Kurdistan Region of Iraq",
+          "Bachelor's degree from a recognized university",
+          "Accepted to or planning to apply to a Master's program abroad",
+          "Meet academic merit requirements",
+          "Pass the scholarship selection process"
+        ],
+        "ku": [
+          "خوێندکارێکی کورد لە هەرێمی کوردستانەوە",
+          "بڕوانامەی بەکالۆریۆس لە زانکۆیەکی دانپێدانراو",
+          "وەرگیراوە یان پلانی هەیە داواکاری پێشکەش بکات بۆ پرۆگرامی ماستەر لە دەرەوەی وڵات",
+          "مەرجەکانی شایستەیی ئەکادیمی بەدیبهێنە",
+          "لە پرۆسەی هەڵبژاردنی سکۆلەرشیپ دەربچن"
+        ],
+        "ar": [
+          "طالب كردي من إقليم كردستان العراق",
+          "درجة البكالوريوس من جامعة معترف بها",
+          "تم قبولك أو التخطيط للتقدم لبرنامج الماجستير في الخارج",
+          "تلبية متطلبات الجدارة الأكاديمية",
+          "اجتياز عملية اختيار المنحة"
+        ]
+      },
+      "priority": {
+        "en": [
+          "High academic achievement",
+          "Leadership or community engagement",
+          "Fields important for Kurdistan's development",
+          "Fair representation across communities and minorities"
+        ],
+        "ku": [
+          "دەستکەوتی ئەکادیمی بەرز",
+          "سەرکردایەتی یان بەشداریکردنی کۆمەڵگا",
+          "بوارگەلێکی گرنگ بۆ پێشکەوتنی کوردستان",
+          "نوێنەرایەتی دادپەروەرانە لە سەرانسەری کۆمەڵگا و کەمینەکاندا"
+        ],
+        "ar": [
+          "التحصيل الدراسي العالي",
+          "القيادة أو المشاركة المجتمعية",
+          "مجالات مهمة لتنمية كردستان",
+          "التمثيل العادل بين المجتمعات والأقليات"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Tuition support",
+          "Funding from sponsoring donors",
+          "Possible living-expense or partial support depending on sponsors"
+        ],
+        "ku": [
+          "پشتگیری کرێی خوێندن",
+          "پارەدان لە بەخشەرە سپۆنسەرکراوەکانەوە",
+          "ئەگەری تێچووی ژیان یان پشتگیری بەشەکی بەپێی سپۆنسەرەکان"
+        ],
+        "ar": [
+          "دعم الرسوم الدراسية",
+          "التمويل من الجهات المانحة الراعية",
+          "تكاليف المعيشة المحتملة أو الدعم الجزئي اعتمادًا على الرعاة"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "Bachelor's certificate and transcripts",
+          "Passport or national ID",
+          "CV",
+          "Motivation letter or personal statement",
+          "University admission letter if available",
+          "Recommendation letters",
+          "English proficiency certificate if required"
+        ],
+        "ku": [
+          "بڕوانامەی بەکالۆریۆس و وەرگێڕان",
+          "پاسپۆرت یان ناسنامەی نیشتمانی",
+          "سی ڤی",
+          "نامەی پاڵنەر یان لێدوانی کەسی",
+          "نامەی وەرگرتنی زانکۆ ئەگەر هەبێت",
+          "نامەی پێشنیار",
+          "بڕوانامەی توانستی زمانی ئینگلیزی ئەگەر پێویست بوو"
+        ],
+        "ar": [
+          "شهادة البكالوريوس وكشف الدرجات",
+          "جواز السفر أو الهوية الوطنية",
+          "السيرة الذاتية",
+          "خطاب تحفيزي أو بيان شخصي",
+          "خطاب القبول بالجامعة إن وجد",
+          "خطابات التوصية",
+          "شهادة إتقان اللغة الإنجليزية إذا لزم الأمر"
+        ]
+      },
+      "whenToApply": {
+        "en": "The application process was announced to begin around August after the 2025 launch.",
+        "ku": "ڕاگەیەندرا کە پرۆسەی داواکاری لە دەوروبەری مانگی ئاب دەستپێدەکات دوای دەستپێکردنی ساڵی ٢٠٢٥.",
+        "ar": "تم الإعلان عن بدء عملية التقديم في شهر أغسطس تقريبًا بعد إطلاق عام 2025."
+      },
+      "website": "https://www.ukh.edu.krd"
+    },
+    {
+      "id": "auk_scholarships",
+      "name": {
+        "en": "American University of Kurdistan Scholarships",
+        "ku": "سکۆلەرشیپی زانکۆی ئەمریکی لە کوردستان",
+        "ar": "منحة الجامعة الأمريكية في كردستان"
+      },
+      "provider": {
+        "en": "American University of Kurdistan (AUK)",
+        "ku": "زانکۆی ئەمریکی لە کوردستان (AUK)",
+        "ar": "الجامعة الأمريكية في كردستان (AUK)"
+      },
+      "studyDestination": {
+        "en": "Duhok, Kurdistan Region of Iraq",
+        "ku": "دهۆک، هەرێمی کوردستانی عێراق",
+        "ar": "دهوك، إقليم كردستان العراق"
+      },
+      "level": [
+        "bachelor"
+      ],
+      "fundingType": "merit_and_need_based",
+      "description": {
+        "en": "Undergraduate financial awards at AUK, including merit scholarships and sponsored awards that can reduce or cover tuition costs.",
+        "ku": "خەڵاتی دارایی بەکالۆریۆس لە AUK، لەوانەش سکۆلەرشیپی شایستەیی و خەڵاتی سپۆنسەرکراو کە دەتوانێت تێچووی خوێندن کەم بکاتەوە یان بیگرێتەوە.",
+        "ar": "الجوائز المالية للطلاب الجامعيين في الجامعة الأمريكية في الكويت، بما في ذلك منح الجدارة والجوائز المدعومة التي يمكن أن تقلل أو تغطي تكاليف التعليم."
+      },
+      "eligibility": {
+        "en": [
+          "Citizen or resident of the Kurdistan Region",
+          "Completed high school with required grades",
+          "Complete admission application to AUK",
+          "Enroll full-time with minimum required credits",
+          "Meet conditions of the specific scholarship"
+        ],
+        "ku": [
+          "هاوڵاتی یان دانیشتووی هەرێمی کوردستان",
+          "ئامادەیی تەواو کردووە بە نمرەی پێویست",
+          "داواکاری وەرگرتن تەواو بکە بۆ AUK",
+          "ناوت تۆمار بکە بە تەواوی کات بە کەمترین کرێدیتی پێویست",
+          "مەرجەکانی سکۆلەرشیپی تایبەت بەدی بکە"
+        ],
+        "ar": [
+          "مواطن أو مقيم في إقليم كوردستان",
+          "أكملت الدراسة الثانوية بالدرجات المطلوبة",
+          "استكمال طلب القبول في الجامعة الأمريكية في المملكة المتحدة",
+          "التسجيل بدوام كامل مع الحد الأدنى من الاعتمادات المطلوبة",
+          "استيفاء شروط المنحة المحددة"
+        ]
+      },
+      "priority": {
+        "en": [
+          "High baccalaureate scores",
+          "Strong English proficiency",
+          "Financial need for need-based scholarships",
+          "Priority programs such as computing, business, engineering, architecture, and nursing"
+        ],
+        "ku": [
+          "نمرەی بەرزی بەکالۆریۆس",
+          "شارەزایی بەهێزی زمانی ئینگلیزی",
+          "پێویستی دارایی بۆ سکۆلەرشیپ لەسەر بنەمای پێویستی",
+          "بەرنامەکانی ئەولەویەت وەک کۆمپیوتەر، بازرگانی، ئەندازیاری، تەلارسازی، و پەرستاری"
+        ],
+        "ar": [
+          "درجات عالية في البكالوريا",
+          "إجادة اللغة الإنجليزية بشكل قوي",
+          "الحاجة المالية للمنح الدراسية على أساس الحاجة",
+          "البرامج ذات الأولوية مثل الحوسبة والأعمال والهندسة والهندسة المعمارية والتمريض"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Full tuition for some scholarships",
+          "Partial tuition support for others",
+          "Possible English preparation",
+          "Admission and registration fees",
+          "Sometimes housing or transportation support"
+        ],
+        "ku": [
+          "کرێی خوێندنی تەواو بۆ هەندێک سکۆلەرشیپ",
+          "پشتگیری بەشەکی خوێندن بۆ کەسانی تر",
+          "ئەگەری ئامادەکاری ئینگلیزی",
+          "نرخی وەرگرتن و ناو تۆمارکردن",
+          "هەندێک جار پشتگیری خانووبەرە یان گواستنەوە"
+        ],
+        "ar": [
+          "الرسوم الدراسية الكاملة لبعض المنح الدراسية",
+          "دعم جزئي للرسوم الدراسية للآخرين",
+          "ممكن إعداد اللغة الإنجليزية",
+          "رسوم القبول والتسجيل",
+          "في بعض الأحيان دعم السكن أو النقل"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "Completed admission application",
+          "High school transcript or baccalaureate certificate",
+          "National ID or passport",
+          "Personal essay or motivation statement",
+          "Proof of household income for need-based awards",
+          "English test scores if required",
+          "Recommendation letters if requested"
+        ],
+        "ku": [
+          "داواکاری وەرگرتن تەواو کراوە",
+          "وەرگێڕانی ئامادەیی یان بڕوانامەی بەکالۆریۆس",
+          "ناسنامەی نیشتمانی یان پاسپۆرت",
+          "وتارێکی کەسی یان بەیاننامەی پاڵنەر",
+          "بەڵگەی داهاتی ماڵ بۆ خەڵاتەکانی بنەمای پێویستی",
+          "نمرەی تاقیکردنەوەی ئینگلیزی ئەگەر پێویست بوو",
+          "نامەی پێشنیار ئەگەر داوای لێکرا"
+        ],
+        "ar": [
+          "طلب القبول المكتمل",
+          "كشف علامات الثانوية العامة أو شهادة البكالوريا",
+          "البطاقة الوطنية أو جواز السفر",
+          "مقالة شخصية أو بيان الدافع",
+          "إثبات دخل الأسرة للحصول على الجوائز على أساس الاحتياجات",
+          "درجات اختبار اللغة الإنجليزية إذا لزم الأمر",
+          "خطابات التوصية إذا طلبت ذلك"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually during the university admission cycle each academic year.",
+        "ku": "بەزۆری لە کاتی خولی وەرگرتنی زانکۆدا هەموو ساڵێکی خوێندن.",
+        "ar": "عادة خلال دورة القبول بالجامعة كل عام دراسي."
+      },
+      "website": "https://auk.edu.krd/admissions/financial-aid-scholarships/"
+    },
+    {
+      "id": "biu_scholarships",
+      "name": {
+        "en": "British International University Scholarships",
+        "ku": "سکۆلەرشیپی زانکۆی نێودەوڵەتی بەریتانیا",
+        "ar": "منحة الجامعة البريطانية الدولية"
+      },
+      "provider": {
+        "en": "British International University (BIU)",
+        "ku": "زانکۆی نێودەوڵەتی بەریتانیا (BIU)",
+        "ar": "الجامعة البريطانية الدولية (BIU)"
+      },
+      "studyDestination": {
+        "en": "Erbil, Kurdistan Region of Iraq",
+        "ku": "هەولێر، هەرێمی کوردستانی عێراق",
+        "ar": "أربيل، إقليم كردستان العراق"
+      },
+      "level": [
+        "bachelor"
+      ],
+      "fundingType": "partial_tuition_discount",
+      "description": {
+        "en": "Merit-based tuition-reduction scholarships mainly based on high-school scores or international exam results.",
+        "ku": "سکۆلەرشیپەکانی کەمکردنەوەی کرێی خوێندن لەسەر بنەمای شایستەیی بە شێوەیەکی سەرەکی لەسەر بنەمای نمرەی ئامادەیی یان ئەنجامی تاقیکردنەوە نێودەوڵەتییەکان.",
+        "ar": "تعتمد المنح الدراسية لخفض الرسوم الدراسية على أساس الجدارة بشكل أساسي على درجات المدرسة الثانوية أو نتائج الامتحانات الدولية."
+      },
+      "eligibility": {
+        "en": [
+          "Completed high school or equivalent",
+          "Receive admission to BIU",
+          "Maintain satisfactory academic performance and attendance"
+        ],
+        "ku": [
+          "ئامادەیی تەواو کردووە یان هاوتای",
+          "وەرگرتنی وەرگرتن لە BIU",
+          "پاراستنی ئەدای ئەکادیمی و ئامادەبوونی جێگەی ڕەزامەندی"
+        ],
+        "ar": [
+          "أكملت الدراسة الثانوية أو ما يعادلها",
+          "الحصول على القبول في جامعة بيرشام الدولية",
+          "الحفاظ على الأداء الأكاديمي والحضور المرضي"
+        ]
+      },
+      "priority": {
+        "en": [
+          "High baccalaureate scores",
+          "Strong academic records or international qualifications",
+          "Applicants to programs such as Computer Science or Engineering"
+        ],
+        "ku": [
+          "نمرەی بەرزی بەکالۆریۆس",
+          "تۆماری ئەکادیمی بەهێز یان بڕوانامەی نێودەوڵەتی",
+          "خوازیارانی پرۆگرامەکانی وەک زانستی کۆمپیوتەر یان ئەندازیاری"
+        ],
+        "ar": [
+          "درجات عالية في البكالوريا",
+          "سجلات أكاديمية قوية أو مؤهلات دولية",
+          "المتقدمون لبرامج مثل علوم الكمبيوتر أو الهندسة"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Partial tuition discount based on grade bands",
+          "Possible reductions for A-Level or AP results"
+        ],
+        "ku": [
+          "داشکاندنی بەشەکی لە کرێی خوێندن بە پشت بەستن بە باندەکانی نمرەکان",
+          "کەمبوونەوەی ئەگەری بۆ ئەنجامەکانی ئاستی A یان AP"
+        ],
+        "ar": [
+          "خصم جزئي على الرسوم الدراسية على أساس نطاقات الدرجات",
+          "التخفيضات المحتملة لنتائج المستوى A أو AP"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "High school certificate and transcript",
+          "National ID or passport",
+          "University application form",
+          "Recent photographs",
+          "International exam certificates if applicable"
+        ],
+        "ku": [
+          "بڕوانامەی ئامادەیی و وەرگێڕان",
+          "ناسنامەی نیشتمانی یان پاسپۆرت",
+          "فۆڕمی داواکاری زانکۆ",
+          "وێنەکانی ئەم دواییە",
+          "بڕوانامەی تاقیکردنەوە نێودەوڵەتییەکان ئەگەر پێویست بێت"
+        ],
+        "ar": [
+          "شهادة الثانوية العامة وكشف الدرجات",
+          "البطاقة الوطنية أو جواز السفر",
+          "استمارة التقديم للجامعة",
+          "الصور الفوتوغرافية الحديثة",
+          "شهادات الامتحانات الدولية إن وجدت"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually considered during the regular admission period after acceptance and grade submission.",
+        "ku": "بەزۆری لە ماوەی وەرگرتنی ئاسایی دوای وەرگرتن و پێشکەشکردنی نمرەکان لەبەرچاو دەگیرێت.",
+        "ar": "يُنظر إليه عادة خلال فترة القبول العادية بعد القبول وتقديم الدرجة."
+      },
+      "website": "https://www.britishuniversity.krd/subfolders/about-us/scholar.html"
+    },
+    {
+      "id": "dafi",
+      "name": {
+        "en": "DAFI Scholarship",
+        "ku": "سکۆلەرشیپی DAFI",
+        "ar": "منحة دافي"
+      },
+      "provider": {
+        "en": "UNHCR, funded by the Government of Germany",
+        "ku": "UNHCR کە لەلایەن حکومەتی ئەڵمانیاوە پارەی بۆ دابین دەکرێت",
+        "ar": "المفوضية السامية للأمم المتحدة لشؤون اللاجئين، بتمويل من الحكومة الألمانية"
+      },
+      "studyDestination": {
+        "en": "Universities in Iraq and the Kurdistan Region",
+        "ku": "زانکۆکانی عێراق و هەرێمی کوردستان",
+        "ar": "الجامعات في العراق وإقليم كردستان"
+      },
+      "level": [
+        "bachelor"
+      ],
+      "fundingType": "fully_funded",
+      "description": {
+        "en": "A higher-education scholarship for refugee students pursuing bachelor's degrees in their country of asylum or home country.",
+        "ku": "سکۆلەرشیپێکی خوێندنی باڵا بۆ ئەو خوێندکارە پەنابەرانەی کە بڕوانامەی بەکالۆریۆس لە وڵاتی پەنابەری یان وڵاتی زێدی خۆیان بەدەست دەهێنن.",
+        "ar": "منحة للتعليم العالي للطلاب اللاجئين الذين يسعون للحصول على درجة البكالوريوس في بلد اللجوء أو وطنهم."
+      },
+      "eligibility": {
+        "en": [
+          "Recognized refugee or asylum seeker registered with UNHCR",
+          "Live in Iraq or the Kurdistan Region",
+          "Completed high school with strong academic results",
+          "Typically 17–25 years old at application",
+          "Admitted to or planning to study at a recognized local university"
+        ],
+        "ku": [
+          "پەنابەری دانپێدانراو یان پەناخوازی تۆمارکراو لە UNHCR",
+          "لە عێراق یان هەرێمی کوردستان بژی",
+          "ئامادەیی تەواو کردووە بە ئەنجامی ئەکادیمی بەهێز",
+          "بە شێوەیەکی ئاسایی تەمەنی 17-25 ساڵە لە کاتی پێشکەشکردن",
+          "وەرگیراوە یان پلانی هەیە لە زانکۆیەکی ناوخۆیی دانپێدانراو بخوێنێت"
+        ],
+        "ar": [
+          "لاجئ أو طالب لجوء معترف به ومسجل لدى المفوضية",
+          "العيش في العراق أو إقليم كردستان",
+          "أكملت المدرسة الثانوية بنتائج أكاديمية قوية",
+          "عادةً ما يتراوح عمرك بين 17 و25 عامًا عند تقديم الطلب",
+          "تم قبوله أو التخطيط للدراسة في إحدى الجامعات المحلية المعترف بها"
+        ]
+      },
+      "priority": {
+        "en": [
+          "Low-income refugee families",
+          "Excellent academic performance",
+          "Female students and persons with disabilities",
+          "Commitment to community contribution"
+        ],
+        "ku": [
+          "خێزانە پەنابەرە کەم داهاتەکان",
+          "ئەدای ئەکادیمی نایاب",
+          "خوێندکاری کچ و خاوەن پێداویستی تایبەت",
+          "پابەندبوون بە بەشداریکردنی کۆمەڵگا"
+        ],
+        "ar": [
+          "الأسر اللاجئة ذات الدخل المنخفض",
+          "أداء أكاديمي ممتاز",
+          "الطالبات والأشخاص ذوي الإعاقة",
+          "الالتزام بالمساهمة المجتمعية"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Tuition fees",
+          "Monthly stipend",
+          "Accommodation and food allowance",
+          "Transportation",
+          "Books and study materials",
+          "Health insurance and mentoring"
+        ],
+        "ku": [
+          "کرێی خوێندن",
+          "مانگانە یارمەتی",
+          "شوێنی نیشتەجێبوون و دەرماڵەی خواردن",
+          "گواستنەوە",
+          "کتێب و کەرەستەی خوێندن",
+          "بیمەی تەندروستی و ڕاهێنەرایەتی"
+        ],
+        "ar": [
+          "الرسوم الدراسية",
+          "راتب شهري",
+          "بدل السكن والطعام",
+          "مواصلات",
+          "الكتب والمواد الدراسية",
+          "التأمين الصحي والإرشاد"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "UNHCR registration certificate",
+          "High school transcript and certificate",
+          "National ID or refugee ID",
+          "University admission letter or proof of application",
+          "Personal information form",
+          "CV or personal statement if requested"
+        ],
+        "ku": [
+          "بڕوانامەی تۆمارکردنی UNHCR",
+          "وەرگێڕانی ئامادەیی و بڕوانامە",
+          "ناسنامەی نیشتمانی یان ناسنامەی پەنابەر",
+          "نامەی وەرگرتنی زانکۆ یان بەڵگەی داواکاری",
+          "فۆڕمی زانیاری کەسی",
+          "سیڤی یان لێدوانی کەسی ئەگەر داوای لێکرا"
+        ],
+        "ar": [
+          "شهادة التسجيل لدى المفوضية",
+          "نسخة وشهادة الثانوية العامة",
+          "الهوية الوطنية أو هوية اللاجئين",
+          "خطاب القبول بالجامعة أو إثبات التقديم",
+          "نموذج المعلومات الشخصية",
+          "السيرة الذاتية أو بيان شخصي إذا طلب ذلك"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually opens once per year following UNHCR announcements.",
+        "ku": "بەزۆری ساڵانە جارێک دەکرێتەوە دوای ڕاگەیاندنەکانی UNHCR.",
+        "ar": "يفتح عادة مرة واحدة في السنة بعد إعلانات المفوضية."
+      },
+      "website": "https://www.unhcr.org/dafi-scholarships.html"
+    },
+    {
+      "id": "spark",
+      "name": {
+        "en": "SPARK Scholarship",
+        "ku": "سکۆلەرشیپی سپارک",
+        "ar": "منحة سبارك"
+      },
+      "provider": {
+        "en": "SPARK",
+        "ku": "سپارک",
+        "ar": "شرارة"
+      },
+      "studyDestination": {
+        "en": "Iraq and the Kurdistan Region",
+        "ku": "عێراق و هەرێمی کوردستان",
+        "ar": "العراق وإقليم كردستان"
+      },
+      "level": [
+        "vocational",
+        "diploma",
+        "bachelor"
+      ],
+      "fundingType": "needs_based",
+      "description": {
+        "en": "Scholarship support for conflict-affected and disadvantaged youth, especially for vocational, diploma, and undergraduate study.",
+        "ku": "پشتگیری سکۆلەرشیپ بۆ گەنجانی تووشبوو بە ململانێ و بێبەش، بە تایبەت بۆ خوێندنی پیشەیی و بڕوانامە و بەکالۆریۆس.",
+        "ar": "دعم المنح الدراسية للشباب المتضررين من النزاع والمحرومين، وخاصة للدراسات المهنية والدبلومات والجامعات."
+      },
+      "eligibility": {
+        "en": [
+          "Completed high school or equivalent",
+          "Age 17–30",
+          "Live in Iraq or the Kurdistan Region",
+          "Want to study a vocational, diploma, or undergraduate program",
+          "Show motivation and financial need"
+        ],
+        "ku": [
+          "ئامادەیی تەواو کردووە یان هاوتای",
+          "تەمەنی ١٧-٣٠ ساڵ",
+          "لە عێراق یان هەرێمی کوردستان بژی",
+          "دەتەوێت پرۆگرامی پیشەیی، بڕوانامە، یان بەکالۆریۆس بخوێنیت",
+          "پاڵنەر و پێویستی دارایی نیشان بدە"
+        ],
+        "ar": [
+          "أكملت الدراسة الثانوية أو ما يعادلها",
+          "العمر 17-30",
+          "العيش في العراق أو إقليم كردستان",
+          "ترغب في دراسة برنامج مهني أو دبلوم أو جامعي",
+          "إظهار الدافع والحاجة المالية"
+        ]
+      },
+      "priority": {
+        "en": [
+          "Syrian refugee students",
+          "Low-income or vulnerable youth",
+          "Female applicants",
+          "Community commitment and motivation"
+        ],
+        "ku": [
+          "خوێندکارە پەنابەرە سوورییەکان",
+          "گەنجانی کەم داهات یان لاواز",
+          "داواکارانی ژن",
+          "پابەندبوون و پاڵنەرەکانی کۆمەڵگا"
+        ],
+        "ar": [
+          "الطلاب اللاجئين السوريين",
+          "الشباب ذوو الدخل المنخفض أو الضعفاء",
+          "المتقدمين الإناث",
+          "التزام المجتمع وتحفيزه"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Tuition or enrollment fees",
+          "Monthly stipend in some programs",
+          "Study materials and books",
+          "Transportation support",
+          "Career and entrepreneurship training"
+        ],
+        "ku": [
+          "کرێی خوێندن یان ناونوسکردن",
+          "مانگانە لە هەندێک بەرنامەدا یارمەتی",
+          "کەرەستەی خوێندن و کتێب",
+          "پشتگیری گواستنەوە",
+          "ڕاهێنانی پیشەیی و کارگێڕی"
+        ],
+        "ar": [
+          "الرسوم الدراسية أو رسوم التسجيل",
+          "- راتب شهري في بعض البرامج",
+          "المواد الدراسية والكتب",
+          "دعم النقل",
+          "التدريب المهني وريادة الأعمال"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "High school certificate or transcript",
+          "National ID or refugee identification card",
+          "Passport or residency card",
+          "SPARK application form",
+          "Proof of financial need if required"
+        ],
+        "ku": [
+          "بڕوانامەی ئامادەیی یان وەرگێڕان",
+          "ناسنامەی نیشتمانی یان ناسنامەی پەنابەر",
+          "پاسپۆرت یان کارتی نیشتەجێبوون",
+          "فۆڕمی داواکاری سپارک",
+          "بەڵگەی پێویستی دارایی ئەگەر پێویست بوو"
+        ],
+        "ar": [
+          "شهادة الثانوية العامة أو كشف الدرجات",
+          "بطاقة الهوية الوطنية أو بطاقة هوية اللاجئين",
+          "جواز السفر أو بطاقة الإقامة",
+          "نموذج طلب سبارك",
+          "إثبات الحاجة المالية إذا لزم الأمر"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually opens once per year, often around summer depending on the program.",
+        "ku": "بەزۆری ساڵانە جارێک دەکرێتەوە، زۆرجار لە دەوروبەری هاویندا بەپێی بەرنامەکە.",
+        "ar": "يفتح عادةً مرة واحدة سنويًا، غالبًا في فصل الصيف اعتمادًا على البرنامج."
+      },
+      "website": "https://spark.ngo/service/scholarships/"
+    },
+    {
+      "id": "chevening",
+      "name": {
+        "en": "Chevening Scholarship",
+        "ku": "سکۆلەرشیپی چێڤینینگ",
+        "ar": "منحة تشيفنينج"
+      },
+      "provider": {
+        "en": "UK Foreign, Commonwealth and Development Office",
+        "ku": "فەرمانگەی دەرەوە و کۆمۆنوێڵس و گەشەپێدانی بەریتانیا",
+        "ar": "وزارة الخارجية والكومنولث والتنمية في المملكة المتحدة"
+      },
+      "studyDestination": {
+        "en": "United Kingdom",
+        "ku": "شانشینی یەکگرتوو",
+        "ar": "المملكة المتحدة"
+      },
+      "level": [
+        "masters"
+      ],
+      "fundingType": "fully_funded",
+      "description": {
+        "en": "A prestigious fully funded scholarship for one-year master's degrees in the UK, focused on future leaders and decision-makers.",
+        "ku": "سکۆلەرشیپێکی بەناوبانگی تەواو دارایی بۆ خوێندنی ماستەر بۆ ماوەی ساڵێک لە بەریتانیا، کە تیایدا سەرنجی لەسەر سەرکردەکان و بڕیاردەرانی داهاتوو بوو.",
+        "ar": "منحة دراسية مرموقة ممولة بالكامل للحصول على درجة الماجستير لمدة عام واحد في المملكة المتحدة، تركز على قادة المستقبل وصناع القرار."
+      },
+      "eligibility": {
+        "en": [
+          "Citizen of Iraq or the Kurdistan Region",
+          "Bachelor's degree equivalent to a UK undergraduate degree",
+          "At least two years of work experience",
+          "Meet chosen university language requirements",
+          "Apply to three eligible UK universities and receive at least one offer"
+        ],
+        "ku": [
+          "هاوڵاتی عێراق یان هەرێمی کوردستان",
+          "بڕوانامەی بەکالۆریۆس یەکسانە بە بڕوانامەی بەکالۆریۆس لە بەریتانیا",
+          "بەلایەنی کەمەوە دوو ساڵ ئەزموونی کارکردن",
+          "مەرجەکانی زمانی زانکۆی هەڵبژێردراو بەدیبهێنە",
+          "داواکاری پێشکەش بکە بۆ سێ زانکۆی شایستە لە بەریتانیا و لانیکەم یەک ئۆفەر وەربگرە"
+        ],
+        "ar": [
+          "مواطن العراق أو إقليم كردستان",
+          "درجة البكالوريوس تعادل درجة البكالوريوس في المملكة المتحدة",
+          "سنتين على الأقل من الخبرة في العمل",
+          "تلبية متطلبات اللغة الجامعية المختارة",
+          "تقدم بطلبك إلى ثلاث جامعات بريطانية مؤهلة واحصل على عرض واحد على الأقل"
+        ]
+      },
+      "priority": {
+        "en": [
+          "Strong leadership potential",
+          "Clear career goals and impact plans",
+          "Community service, leadership, or professional development experience"
+        ],
+        "ku": [
+          "توانای سەرکردایەتی بەهێز",
+          "ئامانجی پیشەیی ڕوون و پلانی کاریگەری",
+          "ئەزموونی خزمەتگوزاری کۆمەڵایەتی، سەرکردایەتی، یان پەرەپێدانی پیشەیی"
+        ],
+        "ar": [
+          "إمكانات قيادية قوية",
+          "أهداف وظيفية واضحة وخطط التأثير",
+          "خدمة المجتمع أو القيادة أو خبرة في التطوير المهني"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Full tuition fees",
+          "Monthly living allowance",
+          "Travel costs",
+          "Visa fees",
+          "Arrival and departure allowances",
+          "Networking and professional development events"
+        ],
+        "ku": [
+          "کرێی خوێندنی تەواو",
+          "دەرماڵەی ژیانی مانگانە",
+          "تێچووی گەشت",
+          "کرێی ڤیزە",
+          "دەرماڵەی هاتن و ڕۆشتن",
+          "بۆنە تۆڕییەکان و پەرەپێدانی پیشەیی"
+        ],
+        "ar": [
+          "الرسوم الدراسية كاملة",
+          "بدل المعيشة الشهري",
+          "تكاليف السفر",
+          "رسوم التأشيرة",
+          "بدلات الوصول والمغادرة",
+          "فعاليات التواصل والتطوير المهني"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "Passport or national ID",
+          "Bachelor's degree certificate and transcripts",
+          "Two recommendation letters",
+          "CV or work experience details",
+          "University offer letter later in the process",
+          "English certificate if required"
+        ],
+        "ku": [
+          "پاسپۆرت یان ناسنامەی نیشتمانی",
+          "بڕوانامەی بەکالۆریۆس و وەرگێڕان",
+          "دوو نامەی پێشنیار",
+          "وردەکارییەکانی سیڤی یان ئەزموونی کار",
+          "نامەی ئۆفەری زانکۆ دواتر لە پرۆسەکەدا",
+          "بڕوانامەی ئینگلیزی ئەگەر پێویست بوو"
+        ],
+        "ar": [
+          "جواز السفر أو الهوية الوطنية",
+          "شهادة درجة البكالوريوس وكشف الدرجات",
+          "رسالتين توصية",
+          "تفاصيل السيرة الذاتية أو الخبرة العملية",
+          "خطاب عرض الجامعة في وقت لاحق من هذه العملية",
+          "شهادة اللغة الإنجليزية إذا لزم الأمر"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually opens in August and closes in early November each year.",
+        "ku": "بەزۆری لە مانگی ئابدا دەکرێتەوە و هەموو ساڵێک لە سەرەتای مانگی نۆڤەمبەردا دادەخرێت.",
+        "ar": "يفتح عادة في أغسطس ويغلق في أوائل نوفمبر من كل عام."
+      },
+      "website": "https://www.chevening.org"
+    },
+    {
+      "id": "fulbright",
+      "name": {
+        "en": "Fulbright Scholarship",
+        "ku": "سکۆلەرشیپی فولبرایت",
+        "ar": "منحة فولبرايت"
+      },
+      "provider": {
+        "en": "U.S. Department of State",
+        "ku": "وەزارەتی دەرەوەی ئەمریکا",
+        "ar": "وزارة الخارجية الأمريكية"
+      },
+      "studyDestination": {
+        "en": "United States",
+        "ku": "ئەمریکا",
+        "ar": "الولايات المتحدة"
+      },
+      "level": [
+        "masters",
+        "research"
+      ],
+      "fundingType": "fully_funded",
+      "description": {
+        "en": "A prestigious international scholarship for master's degrees or research programs in the United States.",
+        "ku": "سکۆلەرشیپێکی نێودەوڵەتی بەناوبانگ بۆ ماستەر یان پرۆگرامی توێژینەوە لە ئەمریکا.",
+        "ar": "منحة دولية مرموقة للحصول على درجة الماجستير أو البرامج البحثية في الولايات المتحدة."
+      },
+      "eligibility": {
+        "en": [
+          "Citizen of Iraq or the Kurdistan Region",
+          "Bachelor's degree from a recognized university",
+          "Strong academic record",
+          "English proficiency such as TOEFL or IELTS",
+          "Leadership potential and community involvement"
+        ],
+        "ku": [
+          "هاوڵاتی عێراق یان هەرێمی کوردستان",
+          "بڕوانامەی بەکالۆریۆس لە زانکۆیەکی دانپێدانراو",
+          "تۆماری ئەکادیمی بەهێز",
+          "شارەزایی زمانی ئینگلیزی وەک TOEFL یان IELTS",
+          "توانای سەرکردایەتی و بەشداریکردنی کۆمەڵگا"
+        ],
+        "ar": [
+          "مواطن العراق أو إقليم كردستان",
+          "درجة البكالوريوس من جامعة معترف بها",
+          "سجل أكاديمي قوي",
+          "إجادة اللغة الإنجليزية مثل TOEFL أو IELTS",
+          "إمكانات القيادة والمشاركة المجتمعية"
+        ]
+      },
+      "priority": {
+        "en": [
+          "Strong academic performance",
+          "Leadership and community impact",
+          "Studies that support development in the home country"
+        ],
+        "ku": [
+          "ئەدای ئەکادیمی بەهێز",
+          "کاریگەری سەرکردایەتی و کۆمەڵگا",
+          "ئەو توێژینەوەیانەی کە پشتگیری لە گەشەپێدان دەکەن لە وڵاتی زێدی خۆیان"
+        ],
+        "ar": [
+          "الأداء الأكاديمي القوي",
+          "القيادة والتأثير المجتمعي",
+          "دراسات تدعم التنمية في الوطن"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Full tuition fees",
+          "Monthly living stipend",
+          "Round-trip airfare",
+          "Health insurance",
+          "Visa sponsorship",
+          "Pre-academic English training if required",
+          "Orientation and academic support"
+        ],
+        "ku": [
+          "کرێی خوێندنی تەواو",
+          "مانگانە یارمەتی ژیانی",
+          "کرێی فڕۆکەی هاتنەوە و گەڕانەوە",
+          "بیمەی تەندروستی",
+          "سپۆنسەری ڤیزە",
+          "ڕاهێنانی زمانی ئینگلیزی پێش ئەکادیمی ئەگەر پێویست بوو",
+          "ئاڕاستەکردن و پشتگیری ئەکادیمی"
+        ],
+        "ar": [
+          "الرسوم الدراسية كاملة",
+          "راتب المعيشة الشهري",
+          "تذكرة طيران ذهابًا وإيابًا",
+          "التأمين الصحي",
+          "رعاية التأشيرة",
+          "التدريب على اللغة الإنجليزية قبل الأكاديمية إذا لزم الأمر",
+          "التوجيه والدعم الأكاديمي"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "Valid passport",
+          "Bachelor's degree certificate and transcripts",
+          "English test score",
+          "Personal statement and study objectives",
+          "CV or resume",
+          "Three recommendation letters"
+        ],
+        "ku": [
+          "پاسپۆرتی کارا",
+          "بڕوانامەی بەکالۆریۆس و وەرگێڕان",
+          "نمرەی تاقیکردنەوەی ئینگلیزی",
+          "لێدوانی کەسی و ئامانجەکانی خوێندن",
+          "سیڤی یان سیڤی",
+          "سێ نامەی پێشنیار"
+        ],
+        "ar": [
+          "جواز سفر ساري المفعول",
+          "شهادة درجة البكالوريوس وكشف الدرجات",
+          "درجة اختبار اللغة الإنجليزية",
+          "البيان الشخصي وأهداف الدراسة",
+          "السيرة الذاتية أو السيرة الذاتية",
+          "ثلاث رسائل توصية"
+        ]
+      },
+      "whenToApply": {
+        "en": "Usually opens once per year, often around February to May.",
+        "ku": "بەزۆری ساڵانە جارێک دەکرێتەوە، زۆرجار لە دەوروبەری مانگی شوبات تا ئایار.",
+        "ar": "يفتح عادةً مرة واحدة سنويًا، غالبًا في الفترة من فبراير إلى مايو."
+      },
+      "website": "https://foreign.fulbrightonline.org"
+    },
+    {
+      "id": "erasmus_mundus",
+      "name": {
+        "en": "Erasmus+ Scholarship (Erasmus Mundus Joint Master Degrees)",
+        "ku": "سکۆلەرشیپی ئیراسموس+ (ماستەری هاوبەشی ئیراسموس موندوس)",
+        "ar": "منحة إيراسموس + (درجات الماجستير المشتركة في إيراسموس موندوس)"
+      },
+      "provider": {
+        "en": "European Commission",
+        "ku": "کۆمیسیۆنی ئەوروپا",
+        "ar": "المفوضية الأوروبية"
+      },
+      "studyDestination": {
+        "en": "Multiple European countries",
+        "ku": "چەندین وڵاتی ئەوروپی",
+        "ar": "دول أوروبية متعددة"
+      },
+      "level": [
+        "masters"
+      ],
+      "fundingType": "fully_funded",
+      "description": {
+        "en": "A fully funded scholarship for joint master's degrees across multiple European universities with study in at least two countries.",
+        "ku": "سکۆلەرشیپێکی تەواو دارایی بۆ بڕوانامەی ماستەر هاوبەش لە سەرانسەری چەندین زانکۆی ئەوروپی لەگەڵ خوێندن لە لانیکەم دوو وڵات.",
+        "ar": "منحة دراسية ممولة بالكامل للحصول على درجة الماجستير المشتركة عبر جامعات أوروبية متعددة مع الدراسة في بلدين على الأقل."
+      },
+      "eligibility": {
+        "en": [
+          "Citizen of Iraq or the Kurdistan Region",
+          "Bachelor's degree from a recognized university",
+          "Meet specific program academic requirements",
+          "Required language proficiency for the chosen consortium"
+        ],
+        "ku": [
+          "هاوڵاتی عێراق یان هەرێمی کوردستان",
+          "بڕوانامەی بەکالۆریۆس لە زانکۆیەکی دانپێدانراو",
+          "پێداویستییە ئەکادیمییە تایبەتەکانی پرۆگرامەکە جێبەجێ بکە",
+          "شارەزایی زمانی پێویستە بۆ کۆنسۆرتیۆمی هەڵبژێردراو"
+        ],
+        "ar": [
+          "مواطن العراق أو إقليم كردستان",
+          "درجة البكالوريوس من جامعة معترف بها",
+          "تلبية المتطلبات الأكاديمية المحددة للبرنامج",
+          "إتقان اللغة المطلوبة للاتحاد المختار"
+        ]
+      },
+      "priority": {
+        "en": [
+          "Excellent academic records",
+          "Motivation for international cooperation",
+          "Applicants from developing or conflict-affected regions",
+          "Leadership, research, or community engagement"
+        ],
+        "ku": [
+          "تۆماری ئەکادیمی نایاب",
+          "پاڵنەر بۆ هاوکاری نێودەوڵەتی",
+          "داواکارانی ناوچە گەشەسەندووەکان یان ناوچە زیانلێکەوتووەکانی ململانێ",
+          "سەرکردایەتی، لێکۆڵینەوە، یان بەشداریکردنی کۆمەڵگا"
+        ],
+        "ar": [
+          "سجلات أكاديمية ممتازة",
+          "الدافع للتعاون الدولي",
+          "المتقدمون من المناطق النامية أو المتضررة من الصراعات",
+          "القيادة أو البحث أو المشاركة المجتمعية"
+        ]
+      },
+      "coverage": {
+        "en": [
+          "Tuition fees",
+          "Monthly living allowance",
+          "Travel costs",
+          "Insurance",
+          "Sometimes visa costs and language courses"
+        ],
+        "ku": [
+          "کرێی خوێندن",
+          "دەرماڵەی ژیانی مانگانە",
+          "تێچووی گەشت",
+          "بیمە",
+          "هەندێک جار تێچووی ڤیزە و خولی زمان"
+        ],
+        "ar": [
+          "الرسوم الدراسية",
+          "بدل المعيشة الشهري",
+          "تكاليف السفر",
+          "تأمين",
+          "في بعض الأحيان تكاليف التأشيرة ودورات اللغة"
+        ]
+      },
+      "requiredDocuments": {
+        "en": [
+          "Bachelor's degree certificate and transcripts",
+          "Passport or national ID",
+          "CV",
+          "Motivation letter",
+          "Recommendation letters",
+          "Proof of language proficiency",
+          "Any program-specific extra documents"
+        ],
+        "ku": [
+          "بڕوانامەی بەکالۆریۆس و وەرگێڕان",
+          "پاسپۆرت یان ناسنامەی نیشتمانی",
+          "سی ڤی",
+          "نامەی پاڵنەر",
+          "نامەی پێشنیار",
+          "بەڵگەی شارەزایی زمان",
+          "هەر بەڵگەنامەیەکی زیادەی تایبەت بە بەرنامە"
+        ],
+        "ar": [
+          "شهادة درجة البكالوريوس وكشف الدرجات",
+          "جواز السفر أو الهوية الوطنية",
+          "السيرة الذاتية",
+          "خطاب الدافع",
+          "خطابات التوصية",
+          "إثبات الكفاءة اللغوية",
+          "أي مستندات إضافية خاصة بالبرنامج"
+        ]
+      },
+      "whenToApply": {
+        "en": "Applications commonly open between October and January depending on the specific consortium.",
+        "ku": "داواکارییەکان بە شێوەیەکی باو لە نێوان مانگەکانی تشرینی یەکەم و یەکدا دەکرێنەوە بەپێی کۆمەڵە تایبەتەکە.",
+        "ar": "عادةً ما يتم فتح الطلبات بين شهري أكتوبر ويناير اعتمادًا على الاتحاد المحدد."
+      },
+      "website": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/erasmus-mundus-joint-master-degrees"
+    }
+  ]
+}

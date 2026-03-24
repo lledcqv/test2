@@ -1,0 +1,478 @@
+{
+  "home": {
+    "welcome_badge": {
+      "en": "🎓 Your Educational Journey Starts Here",
+      "ku": "🎓 گەشتی پەروەردەیی تۆ لێرە دەست پێدەکات",
+      "ar": "🎓 رحلتك التعليمية تبدأ هنا"
+    },
+    "hero_title": {
+  "en": "UniGuide Kurdistan",
+  "ku": "یونی گایدی کوردستان",
+  "ar": "يوني جايد كردستان"
+},
+"hero_subtitle": {
+  "en": "Discover universities, institutes, and scholarships, and find the education that fits your dreams.",
+  "ku": "زانکۆکان و پەیمانگاکان و سکۆلەرشیپەکان بدۆزەرەوە، و ئەو خوێندنە بدۆزەرەوە کە لەگەڵ خەونەکانت دەگونجێت.",
+  "ar": "اكتشف الجامعات والمعاهد والمنح الدراسية، واعثر على التعليم الذي يناسب أحلامك."
+},
+    "search": {
+      "en": "Search",
+      "ku": "گەڕان",
+      "ar": "بحث"
+    },
+    "search_tabs": {
+  "all": {
+    "en": "All",
+    "ku": "هەموو",
+    "ar": "الكل"
+  },
+  "university": {
+    "en": "University",
+    "ku": "زانکۆ",
+    "ar": "جامعة"
+  },
+  "institute": {
+    "en": "Institute",
+    "ku": "پەیمانگا",
+    "ar": "معهد"
+  },
+  "scholarship": {
+    "en": "Scholarship",
+    "ku": "سکۆلەرشیپ",
+    "ar": "منحة"
+  }
+},
+"search_placeholder": {
+  "en": "Search universities, institutes, scholarships...",
+  "ku": "بگەڕێ لە زانکۆ و پەیمانگا و سکۆلەرشیپ...",
+  "ar": "ابحث عن الجامعات والمعاهد والمنح..."
+},
+"stats": {
+  "universities": {
+    "en": "UNIVERSITIES",
+    "ku": "زانکۆکان",
+    "ar": "الجامعات"
+  },
+  "institutes": {
+    "en": "INSTITUTES",
+    "ku": "پەیمانگاکان",
+    "ar": "المعاهد"
+  },
+  "scholarships": {
+    "en": "SCHOLARSHIPS",
+    "ku": "سکۆلەرشیپەکان",
+    "ar": "المنح"
+  },
+  "programs": {
+    "en": "PROGRAMS",
+    "ku": "بەرنامەکان",
+    "ar": "البرامج"
+  }
+},
+    "scroll_down": {
+      "en": "Scroll Down",
+      "ku": "بەرەو خوارەوە",
+      "ar": "تمرير لأسفل"
+    },
+    "trust_badges": {
+      "official_partners": {
+        "title": {
+          "en": "Official KRG Partners",
+          "ku": "هاوبەشە فەرمییەکانی حکومەتی هەرێمی کوردستان",
+          "ar": "شركاء رسميون لحكومة إقليم كردستان"
+        },
+        "desc": {
+          "en": "Verified by Ministry of Higher Education",
+          "ku": "پەسەندکراو لەلایەن وەزارەتی خوێندنی باڵاوە",
+          "ar": "معتمد من وزارة التعليم العالي"
+        }
+      },
+      "free_service": {
+        "title": {
+          "en": "100% Free Service",
+          "ku": "خزمەتگوزاری ١٠٠٪ بەخۆڕایی",
+          "ar": "خدمة مجانية ١٠٠٪"
+        },
+        "desc": {
+          "en": "Always free for students",
+          "ku": "هەمیشە بەخۆڕایی بۆ خوێندکاران",
+          "ar": "دائماً مجانية للطلاب"
+        }
+      },
+      "students_helped": {
+        "title": {
+          "en": "10,000+ Students",
+          "ku": "١٠،٠٠٠+ خوێندکار",
+          "ar": "أكثر من ١٠،٠٠٠ طالب"
+        },
+        "desc": {
+          "en": "Helped since 2020",
+          "ku": "یارمەتی دراوە لە ساڵی ٢٠٢٠ەوە",
+          "ar": "تمت المساعدة منذ ٢٠٢٠"
+        }
+      },
+      "updated": {
+        "title": {
+          "en": "Updated 2025",
+          "ku": "نوێکراوەتەوە ٢٠٢٥",
+          "ar": "محدث ٢٠٢٥"
+        },
+        "desc": {
+          "en": "Latest admission data",
+          "ku": "دوایین زانیاری وەرگرتن",
+          "ar": "أحدث بيانات القبول"
+        }
+      }
+    },
+    "programs": {
+      "subtitle": {
+        "en": "Most Viewed",
+        "ku": "زۆرترین بینراو",
+        "ar": "الأكثر مشاهدة"
+      },
+      "title": {
+        "en": "Popular Programs",
+        "ku": "پرۆگرامە بەناوبانگەکان",
+        "ar": "البرامج الشائعة"
+      },
+      "view_all": {
+        "en": "View All",
+        "ku": "هەمووی بینین",
+        "ar": "عرض الكل"
+      },
+      "badges": {
+        "hot": {
+          "en": "Hot",
+          "ku": "گەرم",
+          "ar": "رائج"
+        },
+        "top_ranked": {
+          "en": "Top Ranked",
+          "ku": "پلەی بەرز",
+          "ar": "الأعلى تصنيفاً"
+        }
+      },
+      "software": {
+        "title": {
+          "en": "Software Engineering",
+          "ku": "ئەندازیاری نەرمەکاڵا",
+          "ar": "هندسة البرمجيات"
+        },
+        "university": {
+          "en": "Salahaddin University",
+          "ku": "زانکۆی سەلاحەدین",
+          "ar": "جامعة صلاح الدين"
+        }
+      },
+      "medicine": {
+        "title": {
+          "en": "Medicine",
+          "ku": "پزیشکی",
+          "ar": "الطب"
+        },
+        "university": {
+          "en": "Hawler Medical University",
+          "ku": "زانکۆی پزیشکی هاولەر",
+          "ar": "جامعة هولير الطبية"
+        }
+      },
+      "networks": {
+        "title": {
+          "en": "Computer Networks",
+          "ku": "تۆڕەکانی کۆمپیوتەر",
+          "ar": "شبكات الحاسوب"
+        },
+        "university": {
+          "en": "Erbil Technical Institute",
+          "ku": "پەیمانگای تەکنیکی هەولێر",
+          "ar": "المعهد التقني أربيل"
+        }
+      },
+      "architecture": {
+        "title": {
+          "en": "Architecture",
+          "ku": "تەلارسازی",
+          "ar": "الهندسة المعمارية"
+        },
+        "university": {
+          "en": "Salahaddin University",
+          "ku": "زانکۆی سەلاحەدین",
+          "ar": "جامعة صلاح الدين"
+        }
+      },
+      "labels": {
+        "years": {
+          "en": "Years",
+          "ku": "ساڵ",
+          "ar": "سنوات"
+        },
+        "acceptance": {
+          "en": "Acceptance",
+          "ku": "نمرەی وەرگرتن",
+          "ar": "نسبة القبول"
+        },
+        "diploma": {
+          "en": "Diploma Program",
+          "ku": "پرۆگرامی دیپلۆم",
+          "ar": "برنامج دبلوم"
+        }
+      }
+    },"top_scholarships": {
+  "en": "Top Scholarships",
+  "ku": "باشترین سکۆلەرشیپەکان",
+  "ar": "أفضل المنح الدراسية"
+},
+"view_all": {
+  "en": "View All",
+  "ku": "هەمووی ببینە",
+  "ar": "عرض الكل"
+},
+    "scholarships_section": {
+      "subtitle": {
+        "en": "Funding Opportunities",
+        "ku": "دەرفەتەکانی پارەدارکردن",
+        "ar": "فرص التمويل"
+      },
+      "title": {
+        "en": "Top Scholarships",
+        "ku": "سکۆلەرشیپە بەرزەکان",
+        "ar": "أفضل المنح الدراسية"
+      },
+      "view_all": {
+        "en": "View All",
+        "ku": "هەمووی بینین",
+        "ar": "عرض الكل"
+      },
+      "deadline": {
+        "en": "Deadline",
+        "ku": "وادەی کۆتایی",
+        "ar": "الموعد النهائي"
+      },
+      "opening_soon": {
+        "en": "Opening Soon",
+        "ku": "بەم زووانە دەکرێتەوە",
+        "ar": "قريباً"
+      },
+      "tags": {
+        "masters": {
+          "en": "Master's",
+          "ku": "ماستەر",
+          "ar": "ماجستير"
+        },
+        "phd": {
+          "en": "PhD",
+          "ku": "دکتۆرا",
+          "ar": "دكتوراه"
+        },
+        "research": {
+          "en": "Research",
+          "ku": "توێژینەوە",
+          "ar": "بحث"
+        },
+        "abroad": {
+          "en": "Abroad",
+          "ku": "دەرەوەی وڵات",
+          "ar": "خارج البلاد"
+        }
+      },
+      "items": {
+        "daad": {
+          "title": {
+            "en": "DAAD Scholarship",
+            "ku": "سکۆلەرشیپی DAAD",
+            "ar": "منحة DAAD"
+          },
+          "desc": {
+            "en": "Germany • Fully Funded",
+            "ku": "ئەڵمانیا • پارەدارکردنی تەواو",
+            "ar": "ألمانيا • ممولة بالكامل"
+          }
+        },
+        "fulbright": {
+          "title": {
+            "en": "Fulbright Program",
+            "ku": "پرۆگرامی فولبرایت",
+            "ar": "برنامج فولبرايت"
+          },
+          "desc": {
+            "en": "USA • Fully Funded",
+            "ku": "ئەمریکا • پارەدارکردنی تەواو",
+            "ar": "الولايات المتحدة • ممولة بالكامل"
+          }
+        },
+        "hcdp": {
+          "title": {
+            "en": "HCDP Program",
+            "ku": "پرۆگرامی HCDP",
+            "ar": "برنامج HCDP"
+          },
+          "desc": {
+            "en": "Kurdistan • Government Funded",
+            "ku": "کوردستان • پارەدارکردنی حکومی",
+            "ar": "كردستان • ممولة حكومياً"
+          }
+        }
+      }
+    },
+    "why_us": {
+      "subtitle": {
+        "en": "Why Students Love Us",
+        "ku": "بۆچی خوێندکاران حەزمان لێدەکەن",
+        "ar": "لماذا يحبنا الطلاب"
+      },
+      "title": {
+        "en": "The Complete Guidance Platform",
+        "ku": "پلاتفۆڕمی ڕێنمایی تەواو",
+        "ar": "منصة التوجيه الكاملة"
+      },
+      "features": {
+        "smart_search": {
+          "title": {
+            "en": "Smart Search",
+            "ku": "گەڕانی زیرەک",
+            "ar": "بحث ذكي"
+          },
+          "desc": {
+            "en": "Find programs by field, city, or acceptance score with our intelligent search",
+            "ku": "پرۆگرامەکان بدۆزەرەوە بەپێی بوار، شار، یان نمرەی وەرگرتن لەگەڵ گەڕانی زیرەکمان",
+            "ar": "ابحث عن البرامج حسب المجال أو المدينة أو درجة القبول مع بحثنا الذكي"
+          }
+        },
+        "acceptance_data": {
+          "title": {
+            "en": "Acceptance Data",
+            "ku": "زانیاری وەرگرتن",
+            "ar": "بيانات القبول"
+          },
+          "desc": {
+            "en": "View real acceptance marks for Zankoline, Parallel, and Night programs",
+            "ku": "نمرە ڕاستەقینەکانی وەرگرتن ببینە بۆ پرۆگرامەکانی زانکۆلاین، هاوتەریب، و شەو",
+            "ar": "عرض علامات القبول الحقيقية لبرامج زانكولين، الموازي، والمسائي"
+          }
+        },
+        "career_outlook": {
+          "title": {
+            "en": "Career Outlook",
+            "ku": "دەرفەتەکانی کار",
+            "ar": "الآفاق المهنية"
+          },
+          "desc": {
+            "en": "See job opportunities for each program before you choose",
+            "ku": "دەرفەتەکانی کار ببینە بۆ هەر پرۆگرامێک پێش هەڵبژاردن",
+            "ar": "شاهد فرص العمل لكل برنامج قبل الاختيار"
+          }
+        },
+        "three_languages": {
+          "title": {
+            "en": "Three Languages",
+            "ku": "سێ زمان",
+            "ar": "ثلاث لغات"
+          },
+          "desc": {
+            "en": "Available in English, Kurdish, and Arabic for everyone",
+            "ku": "بەردەستە بە زمانی ئینگلیزی، کوردی، و عەرەبی بۆ هەموو کەس",
+            "ar": "متاحة باللغات الإنجليزية والكردية والعربية للجميع"
+          }
+        }
+      }
+    },
+    "cta": {
+      "title": {
+        "en": "Ready to Start Your Journey?",
+        "ku": "ئامادەییت بۆ دەستپێکردنی گەشتەکەت؟",
+        "ar": "مستعد لبدء رحلتك؟"
+      },
+      "subtitle": {
+        "en": "Join thousands of students who found their path with UniGuide",
+        "ku": "پەیوەست بە هەزاران خوێندکار کە ڕێگای خۆیان لەگەڵ یونیگاید دۆزیوەتەوە",
+        "ar": "انضم إلى آلاف الطلاب الذين وجدوا طريقهم مع UniGuide"
+      },
+      "explore_button": {
+        "en": "Explore Universities",
+        "ku": "بگەڕێ بەدوای زانکۆکاندا",
+        "ar": "استكشف الجامعات"
+      },
+      "contact_button": {
+        "en": "Contact an Advisor",
+        "ku": "پەیوەندی بکە بە ڕاوێژکارێک",
+        "ar": "اتصل بمستشار"
+      }
+    },
+    "footer": {
+      "description": {
+        "en": "Your trusted guide to education in the Kurdistan Region",
+        "ku": "ڕێنمایی باوەڕپێکراوەکەت بۆ پەروەردە لە هەرێمی کوردستان",
+        "ar": "دليلك الموثوق للتعليم في إقليم كردستان"
+      },
+      "quick_links": {
+        "title": {
+          "en": "Quick Links",
+          "ku": "بەستەرە خێراکان",
+          "ar": "روابط سريعة"
+        }
+      },
+      "support": {
+        "title": {
+          "en": "Support",
+          "ku": "پشتگیری",
+          "ar": "الدعم"
+        }
+      },
+      "contact_info": {
+        "title": {
+          "en": "Contact Info",
+          "ku": "زانیاری پەیوەندی",
+          "ar": "معلومات الاتصال"
+        }
+      },
+      "links": {
+        "universities": {
+          "en": "Universities",
+          "ku": "زانکۆکان",
+          "ar": "الجامعات"
+        },
+        "institutes": {
+          "en": "Institutes",
+          "ku": "پەیمانگاکان",
+          "ar": "المعاهد"
+        },
+        "scholarships": {
+          "en": "Scholarships",
+          "ku": "سکۆلەرشیپەکان",
+          "ar": "المنح الدراسية"
+        },
+        "about": {
+          "en": "About Us",
+          "ku": "دەربارەی ئێمە",
+          "ar": "من نحن"
+        },
+        "contact": {
+          "en": "Contact",
+          "ku": "پەیوەندی",
+          "ar": "اتصال"
+        },
+        "faq": {
+          "en": "FAQ",
+          "ku": "پرسیارە دووبارەکان",
+          "ar": "الأسئلة الشائعة"
+        },
+        "privacy": {
+          "en": "Privacy Policy",
+          "ku": "ڕێسای تایبەتمەندی",
+          "ar": "سياسة الخصوصية"
+        },
+        "terms": {
+          "en": "Terms of Service",
+          "ku": "مەرجەکانی خزمەتگوزاری",
+          "ar": "شروط الخدمة"
+        }
+      },
+      "copyright": {
+        "en": "© 2025 UniGuide Kurdistan. All rights reserved.",
+        "ku": "© ٢٠٢٥ یونیگاید کوردستان. هەموو مافەکان پارێزراون.",
+        "ar": "© ٢٠٢٥ UniGuide كردستان. جميع الحقوق محفوظة."
+      }
+      
+    }
+  }
+}

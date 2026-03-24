@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="site_title">UniGuide Kurdistan</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Fallback CDN for Font Awesome -->
+ 
+</head>
+
+<body>
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links left">
+        <li><a href="index.html" class="active" data-i18n="nav_home">Home</a></li>
+        <li><a href="university.html" data-i18n="nav_university">University</a></li>
+        <li><a href="institute.html" data-i18n="nav_institute">Institute</a></li>
+      </ul>
+
+      <div class="logo">
+        <img src="Photos/Ministry Logo.PNG" alt="UniGuide Logo">
+      </div>
+
+      <ul class="nav-links right">
+        <li class="lang-switch-container">
+          <div class="modern-language-dropdown">
+            <button class="lang-dropdown-btn" type="button">
+              <span>English</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item" type="button" data-lang="en">
+                <span>English</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ku">
+                <span>کوردی</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ar">
+                <span>العربية</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+            </div>
+          </div>
+        </li>
+
+        <li><a href="scholarships.html" data-i18n="nav_scholarships">Scholarships</a></li>
+        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="heroContent">
+  <div class="hero-content">
+    
+    <h1 data-i18n="home.hero_title">UniGuide Kurdistan</h1>
+<p data-i18n="home.hero_subtitle">
+  Discover universities, institutes, and scholarships, and find the education that fits your dreams.
+</p>
+
+    <!-- Search Container -->
+   <!-- Search Container -->
+<div class="search-container">
+  <div class="search-tabs">
+    <button class="search-tab active" data-type="all" data-i18n="home.search_tabs.all">All</button>
+    <button class="search-tab" data-type="university" data-i18n="home.search_tabs.university">University</button>
+    <button class="search-tab" data-type="institute" data-i18n="home.search_tabs.institute">Institute</button>
+    <button class="search-tab" data-type="scholarship" data-i18n="home.search_tabs.scholarship">Scholarship</button>
+  </div>
+
+  <div class="search-box-wrapper">
+    <i class="fas fa-search search-icon"></i>
+    <input
+      type="text"
+      id="mainSearchInput"
+      class="search-input"
+      data-i18n-placeholder="home.search_placeholder"
+      placeholder="Search universities, institutes, scholarships..."
+      autocomplete="off"
+    >
+    <button class="search-clear" id="mainSearchClear" style="display: none;">
+      <i class="fas fa-times-circle"></i>
+    </button>
+    <button class="search-submit" id="mainSearchButton">
+      <span data-i18n="home.search">Search</span>
+      <i class="fas fa-arrow-right"></i>
+    </button>
+  </div>
+
+  <div class="search-results-dropdown" id="mainSearchResults"></div>
+</div>
+
+<div class="stats-grid">
+  <div class="stat-item">
+    <span class="stat-number">25+</span>
+    <span class="stat-label" data-i18n="home.stats.universities">UNIVERSITIES</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">15+</span>
+    <span class="stat-label" data-i18n="home.stats.institutes">INSTITUTES</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">50+</span>
+    <span class="stat-label" data-i18n="home.stats.scholarships">SCHOLARSHIPS</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">200+</span>
+    <span class="stat-label" data-i18n="home.stats.programs">PROGRAMS</span>
+  </div>
+</div>
+
+
+</section>
+
+<!-- Trust Badges Section -->
+<section class="trust-section">
+  <div class="trust-container">
+    <div class="trust-badge">
+      <i class="fas fa-check-circle"></i>
+      <span>
+        <span data-i18n="home.trust_badges.official_partners.title">Official KRG Partners</span>
+        <small data-i18n="home.trust_badges.official_partners.desc">Verified by Ministry of Higher Education</small>
+      </span>
+    </div>
+    <div class="trust-badge">
+      <i class="fas fa-star"></i>
+      <span>
+        <span data-i18n="home.trust_badges.free_service.title">100% Free Service</span>
+        <small data-i18n="home.trust_badges.free_service.desc">Always free for students</small>
+      </span>
+    </div>
+    <div class="trust-badge">
+      <i class="fas fa-users"></i>
+      <span>
+        <span data-i18n="home.trust_badges.students_helped.title">10,000+ Students</span>
+        <small data-i18n="home.trust_badges.students_helped.desc">Helped since 2020</small>
+      </span>
+    </div>
+    <div class="trust-badge">
+      <i class="fas fa-clock"></i>
+      <span>
+        <span data-i18n="home.trust_badges.updated.title">Updated 2025</span>
+        <small data-i18n="home.trust_badges.updated.desc">Latest admission data</small>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Programs Section -->
+<section class="featured-section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-subtitle" data-i18n="home.programs.subtitle">Most Viewed</span>
+        <h2 class="section-title" data-i18n="home.programs.title">Popular Programs</h2>
+      </div>
+      <a href="university.html" class="view-all" data-i18n="home.programs.view_all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    
+    <div class="featured-grid">
+      <!-- Software Engineering (Salahaddin) -->
+      <div class="featured-card" onclick="window.location='department-details.html?uni=salahaddin_university&dept=software_engineering_department'">
+        <div class="featured-badge" data-i18n="home.programs.badges.hot">Hot</div>
+        <div class="featured-icon">
+          <i class="fas fa-laptop-code"></i>
+        </div>
+        <h3 data-i18n="home.programs.software.title">Software Engineering</h3>
+        <p class="featured-univ" data-i18n="home.programs.software.university">Salahaddin University</p>
+        <div class="featured-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Erbil</span>
+          <span><i class="fas fa-clock"></i> 4 <span data-i18n="home.programs.labels.years">Years</span></span>
+        </div>
+        <div class="featured-footer">
+          <span class="featured-mark"><span data-i18n="home.programs.labels.acceptance">Acceptance</span>: 93.5%</span>
+          <button class="featured-btn">View <i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Medicine (Hawler Medical) -->
+      <div class="featured-card" onclick="window.location='department-details.html?uni=hawler_medical_university&dept=medicine'">
+        <div class="featured-badge featured-badge-gold" data-i18n="home.programs.badges.top_ranked">Top Ranked</div>
+        <div class="featured-icon">
+          <i class="fas fa-heartbeat"></i>
+        </div>
+        <h3 data-i18n="home.programs.medicine.title">Medicine</h3>
+        <p class="featured-univ" data-i18n="home.programs.medicine.university">Hawler Medical University</p>
+        <div class="featured-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Erbil</span>
+          <span><i class="fas fa-clock"></i> 6 <span data-i18n="home.programs.labels.years">Years</span></span>
+        </div>
+        <div class="featured-footer">
+          <span class="featured-mark"><span data-i18n="home.programs.labels.acceptance">Acceptance</span>: 95%</span>
+          <button class="featured-btn">View <i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <!-- Computer Networks (Erbil Technical Institute) -->
+      <div class="featured-card" onclick="window.location='institute-department-details.html?inst=erbil_technical_institute&section=information_technology&dept=computer-networks'">
+        <div class="featured-icon">
+          <i class="fas fa-network-wired"></i>
+        </div>
+        <h3 data-i18n="home.programs.networks.title">Computer Networks</h3>
+        <p class="featured-univ" data-i18n="home.programs.networks.university">Erbil Technical Institute</p>
+        <div class="featured-meta">
+          <span><i class="fas fa-map-marker-alt"></i> Erbil</span>
+          <span><i class="fas fa-clock"></i> 2 <span data-i18n="home.programs.labels.years">Years</span></span>
+        </div>
+        <div class="featured-footer">
+          <span class="featured-mark" data-i18n="home.programs.labels.diploma">Diploma Program</span>
+          <button class="featured-btn">View <i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Top Scholarships Section -->
+<section class="scholarships-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title" data-i18n="home.scholarships_section.title">Top Scholarships</h2>
+<a href="scholarships.html" class="view-all">
+  <span data-i18n="home.scholarships_section.view_all">View All</span> <i class="fas fa-arrow-right"></i>
+</a>
+    </div>
+    
+    <div class="scholarships-grid-home">
+      <!-- DAAD Scholarship - Germany SVG -->
+     <div class="scholarship-card-home" id="homeSch1Card" onclick="window.location='scholarship-detail.html?id=dafi'">
+  <div class="scholarship-flag-home flag-svg" id="homeSch1Flag">
+    <!-- keep the same Germany SVG -->
+  </div>
+  <div class="scholarship-content-home">
+    <h3 id="homeSch1Title">DAAD Scholarship</h3>
+    <p id="homeSch1Meta">Germany • Fully Funded</p>
+    <div class="scholarship-tags-home" id="homeSch1Tags">
+      <span>Master's</span>
+      <span>PhD</span>
+    </div>
+    <div class="scholarship-deadline-home" id="homeSch1Deadline">Deadline</div>
+  </div>
+</div>
+
+      <!-- Fulbright Program - USA SVG -->
+      <div class="scholarship-card-home" id="homeSch2Card" onclick="window.location='scholarship-detail.html?id=fulbright'">
+  <div class="scholarship-flag-home flag-svg" id="homeSch2Flag">
+    <!-- keep the same USA SVG -->
+  </div>
+  <div class="scholarship-content-home">
+    <h3 id="homeSch2Title">Fulbright Program</h3>
+    <p id="homeSch2Meta">USA • Fully Funded</p>
+    <div class="scholarship-tags-home" id="homeSch2Tags">
+      <span>Master's</span>
+      <span>Research</span>
+    </div>
+    <div class="scholarship-deadline-home" id="homeSch2Deadline">Deadline</div>
+  </div>
+</div>
+
+      <!-- HCDP Program - Kurdistan SVG with Star -->
+      <div class="scholarship-card-home" id="homeSch3Card" onclick="window.location='scholarship-detail.html?id=hcdp'">
+  <div class="scholarship-flag-home flag-svg" id="homeSch3Flag">
+    <!-- keep the same Kurdistan SVG -->
+  </div>
+  <div class="scholarship-content-home">
+    <h3 id="homeSch3Title">HCDP Program</h3>
+    <p id="homeSch3Meta">Kurdistan • Government Funded</p>
+    <div class="scholarship-tags-home" id="homeSch3Tags">
+      <span>Master's</span>
+      <span>PhD</span>
+      <span>Abroad</span>
+    </div>
+    <div class="scholarship-deadline-home" id="homeSch3Deadline">Deadline</div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us Section -->
+<section class="why-section">
+  <div class="container">
+    <div class="why-us-header">
+      <span class="why-subtitle" data-i18n="home.why_us.subtitle">Why Students Love Us</span>
+      <h2 class="why-title" data-i18n="home.why_us.title">The Complete Guidance Platform</h2>
+    </div>
+    
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">
+          <i class="fas fa-search"></i>
+        </div>
+        <h3 data-i18n="home.why_us.features.smart_search.title">Smart Search</h3>
+        <p data-i18n="home.why_us.features.smart_search.desc">Find programs by field, city, or acceptance score with our intelligent search</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">
+          <i class="fas fa-chart-line"></i>
+        </div>
+        <h3 data-i18n="home.why_us.features.acceptance_data.title">Acceptance Data</h3>
+        <p data-i18n="home.why_us.features.acceptance_data.desc">View real acceptance marks for Zankoline, Parallel, and Night programs</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">
+          <i class="fas fa-briefcase"></i>
+        </div>
+        <h3 data-i18n="home.why_us.features.career_outlook.title">Career Outlook</h3>
+        <p data-i18n="home.why_us.features.career_outlook.desc">See job opportunities for each program before you choose</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">
+          <i class="fas fa-language"></i>
+        </div>
+        <h3 data-i18n="home.why_us.features.three_languages.title">Three Languages</h3>
+        <p data-i18n="home.why_us.features.three_languages.desc">Available in English, Kurdish, and Arabic for everyone</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section">
+  <div class="cta-container">
+    <h2 data-i18n="home.cta.title">Ready to Start Your Journey?</h2>
+    <p data-i18n="home.cta.subtitle">Join thousands of students who found their path with UniGuide</p>
+    <div class="cta-buttons">
+      <a href="university.html" class="cta-btn primary" data-i18n="home.cta.explore_button">Explore Universities</a>
+      <a href="contact.html" class="cta-btn secondary" data-i18n="home.cta.contact_button">Contact an Advisor</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <img src="Photos/Ministry Logo.PNG" alt="UniGuide" class="footer-logo">
+      <p data-i18n="home.footer.description">Your trusted guide to education in Kurdistan</p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="home.footer.quick_links.title">Quick Links</h4>
+      <ul>
+        <li><a href="university.html" data-i18n="home.footer.links.universities">Universities</a></li>
+        <li><a href="institute.html" data-i18n="home.footer.links.institutes">Institutes</a></li>
+        <li><a href="scholarships.html" data-i18n="home.footer.links.scholarships">Scholarships</a></li>
+        <li><a href="about.html" data-i18n="home.footer.links.about">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="home.footer.support.title">Support</h4>
+      <ul>
+        <li><a href="contact.html" data-i18n="home.footer.links.contact">Contact</a></li>
+        <li><a href="#" data-i18n="home.footer.links.faq">FAQ</a></li>
+        <li><a href="#" data-i18n="home.footer.links.privacy">Privacy Policy</a></li>
+        <li><a href="#" data-i18n="home.footer.links.terms">Terms of Service</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="home.footer.contact_info.title">Contact Info</h4>
+      <ul class="footer-contact">
+        <li><i class="fas fa-map-marker-alt"></i> Erbil, Kurdistan Region, Iraq</li>
+        <li><i class="fas fa-phone"></i> +964 (0) 123 456 789</li>
+        <li><i class="fas fa-envelope"></i> info@uniguide-kurdistan.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-i18n="home.footer.copyright">© 2025 UniGuide Kurdistan. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+// ==================== CLEANED SCRIPT ====================
+let currentLang = localStorage.getItem('lang') || 'en';
+let uiData = null;
+let homeData = null;
+
+// Load both translation files
+async function loadTranslations() {
+  try {
+    const [uiRes, homeRes] = await Promise.all([
+      fetch('data/ui.json'),
+      fetch('data/home-translations.json').catch(() => null)
+    ]);
+    
+    if (!uiRes.ok) throw new Error('Failed to load ui.json');
+    uiData = await uiRes.json();
+    
+    if (homeRes && homeRes.ok) {
+      homeData = await homeRes.json();
+      console.log('Home translations loaded');
+    }
+    
+    return true;
+  } catch (error) {
+    console.error('Error loading translations:', error);
+    return false;
+  }
+}
+
+// Helper to get nested object values
+function getNestedValue(obj, path) {
+  return path.split('.').reduce((current, key) => {
+    return current && current[key] !== undefined ? current[key] : null;
+  }, obj);
+}
+
+// Translation function
+function t(key) {
+  if (!key) return '';
+  
+  if (key.startsWith('home.') && homeData) {
+    const value = getNestedValue(homeData, key);
+    if (value && value[currentLang]) return value[currentLang];
+    if (value && value.en) return value.en;
+  }
+  
+  if (uiData && uiData.ui && uiData.ui[key]) {
+    return uiData.ui[key][currentLang] || uiData.ui[key].en || key;
+  }
+  
+  return key;
+}
+
+// Pick language from object
+function pickLang(obj) {
+  if (!obj) return '';
+  return obj[currentLang] || obj.en || obj.ar || obj.ku || '';
+}
+
+// Apply translations
+function applyTranslations() {
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    const value = t(key);
+    if (value) el.textContent = value;
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    const value = t(key);
+    if (value) el.placeholder = value;
+  });
+
+  const titleEl = document.querySelector('title[data-i18n]');
+  if (titleEl) {
+    const value = t(titleEl.getAttribute('data-i18n'));
+    if (value) document.title = value;
+  }
+
+  const dropdownBtn = document.querySelector('.lang-dropdown-btn span');
+  if (dropdownBtn) {
+    const langNames = { en: 'English', ku: 'کوردی', ar: 'العربية' };
+    dropdownBtn.textContent = langNames[currentLang];
+  }
+
+  document.querySelectorAll('.lang-dropdown-item').forEach(item => {
+    const lang = item.dataset.lang;
+    item.classList.toggle('active', lang === currentLang);
+  });
+}
+
+// Change language
+function setLang(lang) {
+  localStorage.setItem('lang', lang);
+  sessionStorage.setItem('clearSearchOnLoad', '1');
+  window.location.reload();
+}
+
+// Language dropdown
+function initLanguageDropdown() {
+  const dropdownBtn = document.querySelector('.lang-dropdown-btn');
+  const dropdownMenu = document.querySelector('.lang-dropdown-menu');
+  
+  if (!dropdownBtn || !dropdownMenu) return;
+  
+  dropdownBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dropdownBtn.classList.toggle('active');
+    dropdownMenu.classList.toggle('active');
+  });
+  
+  document.addEventListener('click', (e) => {
+    if (!dropdownBtn.contains(e.target) && !dropdownMenu.contains(e.target)) {
+      dropdownBtn.classList.remove('active');
+      dropdownMenu.classList.remove('active');
+    }
+  });
+  
+  dropdownMenu.querySelectorAll('.lang-dropdown-item').forEach(item => {
+    item.addEventListener('click', () => {
+      const lang = item.dataset.lang;
+      setLang(lang);
+      dropdownBtn.classList.remove('active');
+      dropdownMenu.classList.remove('active');
+    });
+  });
+}
+
+// Mobile menu
+function initMobileMenu() {
+  const menuToggle = document.getElementById('menuToggle');
+  const navContainer = document.querySelector('.nav-container');
+  const navLists = document.querySelectorAll('.nav-links');
+  const langDropdown = document.querySelector('.modern-language-dropdown');
+
+  if (!menuToggle || !navContainer || !navLists.length) return;
+
+  function isMobile() {
+    return window.innerWidth <= 768;
+  }
+
+  function isMenuOpen() {
+    return [...navLists].some(list => list.classList.contains('active'));
+  }
+
+  function openMenu() {
+    if (!isMobile()) return;
+    navLists.forEach(list => list.classList.add('active'));
+    document.body.classList.add('menu-open');
+  }
+
+  function closeMenu() {
+    navLists.forEach(list => list.classList.remove('active'));
+    document.body.classList.remove('menu-open');
+  }
+
+  menuToggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    isMenuOpen() ? closeMenu() : openMenu();
+  });
+
+  navLists.forEach(list => {
+    list.addEventListener('click', function (e) {
+      e.stopPropagation();
+    });
+  });
+
+  if (langDropdown) {
+    langDropdown.addEventListener('click', function (e) {
+      e.stopPropagation();
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!isMobile()) return;
+    if (isMenuOpen() && !navContainer.contains(e.target)) {
+      closeMenu();
+    }
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', function () {
+      if (isMobile()) closeMenu();
+    });
+  });
+
+  window.addEventListener('scroll', function () {
+    if (isMobile() && isMenuOpen()) closeMenu();
+  }, { passive: true });
+
+  window.addEventListener('touchmove', function () {
+    if (isMobile() && isMenuOpen()) closeMenu();
+  }, { passive: true });
+
+  window.addEventListener('resize', function () {
+    if (!isMobile()) closeMenu();
+  });
+}
+// Scroll indicator
+function initScrollIndicator() {
+  const scrollIndicator = document.querySelector('.scroll-down');
+  if (scrollIndicator) {
+    scrollIndicator.addEventListener('click', () => {
+      window.scrollTo({
+        top: window.innerHeight,
+        behavior: 'auto'
+      });
+    });
+  }
+}
+
+// Hero animation
+function initHeroAnimation() {
+  const hero = document.getElementById('heroContent');
+  if (hero) {
+    setTimeout(() => hero.classList.add('heroContentVisible'), 500);
+  }
+}
+
+// ===== WORKING SEARCH WITH REAL DATA =====
+(function() {
+  // Helper: escape HTML
+  function escapeHtml(text) {
+    if (!text) return '';
+    return String(text)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  // Helper: get text in current language
+  function getText(obj) {
+    if (!obj) return '';
+    const lang = localStorage.getItem('lang') || 'en';
+    return obj[lang] || obj.en || obj.ar || obj.ku || String(obj);
+  }
+
+  // Get DOM elements
+  const searchInput = document.getElementById('mainSearchInput');
+  const searchResults = document.getElementById('mainSearchResults');
+  const searchClear = document.getElementById('mainSearchClear');
+  const searchButton = document.getElementById('mainSearchButton');
+  const searchTabs = document.querySelectorAll('.search-tab');
+  
+  if (!searchInput || !searchResults) return;
+
+  let activeTab = 'all';
+  let allData = { universities: [], institutes: [], scholarships: [] };
+
+  // Load real data
+  async function loadData() {
+    try {
+      console.log('Loading data...');
+      const ugRes = await fetch('data/ug_data.json');
+      if (ugRes.ok) {
+        const ugData = await ugRes.json();
+        allData.universities = ugData.universities || [];
+        allData.institutes = ugData.institutes || [];
+      } else {
+        console.warn('Could not load ug_data.json');
+      }
+
+      const schRes = await fetch('data/scholarships.json');
+      if (schRes.ok) {
+        const schData = await schRes.json();
+        allData.scholarships = schData.scholarships || [];
+      } else {
+        console.warn('Could not load scholarships.json');
+      }
+
+      // If no data, use fallback
+      if (allData.universities.length === 0 && allData.institutes.length === 0 && allData.scholarships.length === 0) {
+        console.log('Using fallback mock data');
+        allData = {
+          universities: [
+            { id: 'salahaddin', name: { en: 'Salahaddin University' }, locationText: { en: 'Erbil' } },
+            { id: 'hawler-medical', name: { en: 'Hawler Medical University' }, locationText: { en: 'Erbil' } }
+          ],
+          institutes: [
+            { id: 'erbil-technical', name: { en: 'Erbil Technical Institute' }, locationText: { en: 'Erbil' } }
+          ],
+          scholarships: [
+            { id: 'daad', name: { en: 'DAAD Scholarship' }, provider: { en: 'Germany' }, studyDestination: { en: 'Germany' } },
+            { id: 'fulbright', name: { en: 'Fulbright Program' }, provider: { en: 'USA' }, studyDestination: { en: 'USA' } }
+          ]
+        };
+      }
+    } catch (err) {
+      console.error('Error loading data:', err);
+    }
+  }
+
+  loadData();
+
+  // Tab click
+  searchTabs.forEach(tab => {
+    tab.addEventListener('click', function() {
+      searchTabs.forEach(t => t.classList.remove('active'));
+      this.classList.add('active');
+      activeTab = this.dataset.type;
+      if (searchInput.value.length >= 2) performSearch(searchInput.value);
+    });
+  });
+
+  // Input typing
+  searchInput.addEventListener('input', function () {
+  const query = this.value.trim();
+  searchClear.style.display = query.length > 0 ? 'flex' : 'none';
+
+  clearTimeout(window.searchTimeout);
+
+  if (query.length >= 2) {
+    searchResults.innerHTML = `<div class="search-loading"><i class="fas fa-spinner fa-spin"></i> ${t('home.search')}</div>`;
+    searchResults.classList.add('active');
+    window.searchTimeout = setTimeout(() => performSearch(query), 300);
+  } else {
+    searchResults.innerHTML = '';
+    searchResults.classList.remove('active');
+  }
+});
+
+  // Clear button
+ searchClear.addEventListener('click', function () {
+  searchInput.value = '';
+  searchInput.focus();
+  this.style.display = 'none';
+  clearTimeout(window.searchTimeout);
+  searchResults.innerHTML = '';
+  searchResults.classList.remove('active');
+});
+
+  // Search button
+  searchButton.addEventListener('click', function() {
+    const query = searchInput.value.trim();
+    if (query.length >= 2) performSearch(query);
+  });
+
+  // Click outside to close
+  document.addEventListener('click', function(e) {
+    if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
+      searchResults.classList.remove('active');
+    }
+  });
+
+  // Perform search
+  function performSearch(query) {
+    const lowerQuery = query.toLowerCase();
+    let results = [];
+
+    // Search universities
+    if (activeTab === 'all' || activeTab === 'university') {
+      allData.universities.forEach(uni => {
+        const uniName = getText(uni.name).toLowerCase();
+        if (uniName.includes(lowerQuery)) {
+          results.push({
+            title: getText(uni.name),
+            type: t('home.search_tabs.university'),
+            location: getText(uni.locationText),
+            url: `university-detail.html?id=${encodeURIComponent(uni.id)}`,
+            icon: 'university'
+          });
+        }
+      });
+    }
+
+    // Search institutes
+    if (activeTab === 'all' || activeTab === 'institute') {
+      allData.institutes.forEach(inst => {
+        const instName = getText(inst.name).toLowerCase();
+        if (instName.includes(lowerQuery)) {
+          results.push({
+            title: getText(inst.name),
+            type: t('home.search_tabs.institute'),
+            location: getText(inst.locationText),
+            url: `institute-detail.html?id=${encodeURIComponent(inst.id)}`,
+            icon: 'school'
+          });
+        }
+      });
+    }
+
+    // Search scholarships
+    if (activeTab === 'all' || activeTab === 'scholarship') {
+      allData.scholarships.forEach(sch => {
+        const schName = getText(sch.name).toLowerCase();
+        const provider = getText(sch.provider).toLowerCase();
+        if (schName.includes(lowerQuery) || provider.includes(lowerQuery)) {
+          results.push({
+            title: getText(sch.name),
+            type: t('home.search_tabs.scholarship'),
+            location: getText(sch.studyDestination),
+            url: `scholarship-detail.html?id=${encodeURIComponent(sch.id)}`,
+            icon: 'graduation-cap'
+          });
+        }
+      });
+    }
+
+    // Limit to 10 results
+    results = results.slice(0, 10);
+
+    // Display
+    if (results.length > 0) {
+      searchResults.innerHTML = results.map(item => `
+        <a href="${item.url}" class="result-item">
+          <div class="result-icon">
+            <i class="fas fa-${item.icon}"></i>
+          </div>
+          <div class="result-info">
+            <div class="result-title">${escapeHtml(item.title)}</div>
+            <div class="result-meta">
+              <span class="result-type">${escapeHtml(item.type)}</span>
+              ${item.location ? `<span class="result-location"><i class="fas fa-map-marker-alt"></i> ${escapeHtml(item.location)}</span>` : ''}
+            </div>
+          </div>
+        </a>
+      `).join('');
+    } else {
+      searchResults.innerHTML = `
+        <div class="no-results">
+          <i class="fas fa-search"></i>
+          <p>${currentLang === 'ku' ? 'هیچ ئەنجامێک نەدۆزرایەوە بۆ' : currentLang === 'ar' ? 'لم يتم العثور على نتائج لـ' : 'No results found for'} "${escapeHtml(query)}"</p>
+        </div>
+      `;
+    }
+  }
+  function homeScholarshipLevelText(level) {
+  const map = {
+    bachelor: {
+      en: "Bachelor's",
+      ku: "بەکالۆریۆس",
+      ar: "بكالوريوس"
+    },
+    masters: {
+      en: "Master's",
+      ku: "ماستەر",
+      ar: "ماجستير"
+    },
+    phd: {
+      en: "PhD",
+      ku: "دکتۆرا",
+      ar: "دكتوراه"
+    },
+    research: {
+      en: "Research",
+      ku: "توێژینەوە",
+      ar: "بحث"
+    }
+  };
+
+  return pickLang(map[level] || { en: level, ku: level, ar: level });
+}
+
+function homeScholarshipFundingText(type) {
+  const map = {
+    fully_funded: {
+      en: "Fully Funded",
+      ku: "تەواو دابینکراو",
+      ar: "ممولة بالكامل"
+    },
+    sponsor_funded: {
+      en: "Sponsor Funded",
+      ku: "سپۆنسەرکراو",
+      ar: "ممولة من جهة راعية"
+    },
+    merit_and_need_based: {
+      en: "Merit & Need Based",
+      ku: "لەسەر بنەمای شایستەیی و پێویستی",
+      ar: "على أساس الجدارة والحاجة"
+    },
+    merit_based: {
+      en: "Merit Based",
+      ku: "لەسەر بنەمای شایستەیی",
+      ar: "على أساس الجدارة"
+    },
+    government_funded: {
+      en: "Government Funded",
+      ku: "لە لایەن حکومەتەوە دابینکراو",
+      ar: "ممولة حكومياً"
+    }
+  };
+
+  return pickLang(map[type] || { en: type, ku: type, ar: type });
+}
+function getHomeScholarshipFlagInfo(item) {
+  const id = (item.id || "").toLowerCase();
+
+  const map = {
+    hcdp: { src: "Photos/Kurdistan.jpg", alt: "Kurdistan Flag" },
+    baldar: { src: "Photos/Kurdistan.jpg", alt: "Kurdistan Flag" },
+    auk_scholarships: { src: "Photos/Kurdistan.jpg", alt: "Kurdistan Flag" },
+    biu_scholarships: { src: "Photos/Kurdistan.jpg", alt: "Kurdistan Flag" },
+    dafi: { src: "Photos/Germany.jpg", alt: "Germany Flag" },
+    spark: { src: "Photos/Netherlands.png", alt: "Netherlands Flag" },
+    chevening: { src: "Photos/UK.png", alt: "UK Flag" },
+    fulbright: { src: "Photos/USA.jpg", alt: "USA Flag" },
+    erasmus_mundus: { src: "Photos/europe.png", alt: "Europe Flag" }
+  };
+
+  return map[id] || { src: "Photos/default-scholarship.png", alt: "Scholarship" };
+}
+async function renderHomeScholarships() {
+  try {
+    const res = await fetch("data/scholarships.json");
+    if (!res.ok) return;
+
+    const data = await res.json();
+    const all = data.scholarships || [];
+
+    const picked = [
+  all.find(item => item.id === "dafi"),
+  all.find(item => item.id === "fulbright"),
+  all.find(item => item.id === "auk_scholarships")
+].filter(Boolean);
+
+picked.forEach((sch, index) => {
+      const n = index + 1;
+
+      const card = document.getElementById(`homeSch${n}Card`);
+      const flag = document.getElementById(`homeSch${n}Flag`);
+      const title = document.getElementById(`homeSch${n}Title`);
+      const meta = document.getElementById(`homeSch${n}Meta`);
+      const tags = document.getElementById(`homeSch${n}Tags`);
+      const deadline = document.getElementById(`homeSch${n}Deadline`);
+
+      if (card) {
+        card.onclick = () => {
+          window.location = `scholarship-detail.html?id=${encodeURIComponent(sch.id)}`;
+        };
+      }
+
+      if (flag) {
+        const flagInfo = getHomeScholarshipFlagInfo(sch);
+        flag.innerHTML = `<img src="${flagInfo.src}" alt="${flagInfo.alt}">`;
+      }
+
+      if (title) {
+        title.textContent = pickLang(sch.name);
+      }
+
+      if (meta) {
+  const destination = pickLang(sch.studyDestination);
+  meta.textContent = destination;
+}
+
+if (tags) {
+  const funding = homeScholarshipFundingText(sch.fundingType || "");
+
+  tags.innerHTML = `
+    <span class="funding-pill">${funding}</span>
+    ${(sch.level || [])
+      .slice(0, 3)
+      .map(level => `<span>${homeScholarshipLevelText(level)}</span>`)
+      .join("")}
+  `;
+}
+
+      if (deadline) {
+        deadline.style.display = "none";
+      }
+    });
+  } catch (err) {
+    console.error("Failed to render home scholarships:", err);
+  }
+}
+window.renderHomeScholarships = renderHomeScholarships;
+})();
+
+// ==================== INITIALIZATION ====================
+document.addEventListener('DOMContentLoaded', async function() {
+  await loadTranslations();
+  applyTranslations();
+  if (window.renderHomeScholarships) {
+  await window.renderHomeScholarships();
+}
+  initLanguageDropdown();
+  initMobileMenu();
+  initScrollIndicator();
+  initHeroAnimation();
+});
+
+// Expose globally
+window.setLang = setLang;
+window.pickLang = pickLang;
+window.t = t;
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="nav_scholarships">Scholarships – UniGuide Kurdistan</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links left">
+        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+        <li><a href="university.html" data-i18n="nav_university">University</a></li>
+        <li><a href="institute.html" data-i18n="nav_institute">Institute</a></li>
+      </ul>
+
+      <div class="logo">
+        <img src="Photos/Ministry Logo.PNG" alt="UniGuide Logo">
+      </div>
+
+      <ul class="nav-links right">
+        <li class="lang-switch-container">
+          <div class="modern-language-dropdown">
+            <button class="lang-dropdown-btn" type="button">
+              <span>English</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item" type="button" data-lang="en">
+                <span>English</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ku">
+                <span>کوردی</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ar">
+                <span>العربية</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+            </div>
+          </div>
+        </li>
+
+        <li><a href="scholarships.html" class="active" data-i18n="nav_scholarships">Scholarships</a></li>
+        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </nav>
+</header>
+
+<main class="sch-page">
+  <div class="sch-container">
+    <div class="uni-tabs sch-tabs" id="schFilterTabs"></div>
+    <div class="sch-grid" id="schGrid"></div>
+  </div>
+</main>
+
+<script src="data-ui.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    renderScholarshipList();
+  });
+</script>
+</body>
+</html>

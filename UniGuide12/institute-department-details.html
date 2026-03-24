@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="nav_institute">Department Details – UniGuide Kurdistan</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script defer src="script.js"></script>
+  <script defer src="data-ui.js"></script>
+  <script defer src="inst-dept.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links left">
+        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+        <li><a href="university.html" data-i18n="nav_university">University</a></li>
+        <li><a href="institute.html" class="active" data-i18n="nav_institute">Institute</a></li>
+      </ul>
+
+      <div class="logo">
+        <img src="Photos/Ministry Logo.PNG" alt="UniGuide Logo">
+      </div>
+
+      <ul class="nav-links right">
+        <li class="lang-switch-container">
+          <div class="modern-language-dropdown">
+            <button class="lang-dropdown-btn" type="button">
+              <span>English</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item" type="button" data-lang="en">
+                <span>English</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ku">
+                <span>کوردی</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ar">
+                <span>العربية</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+            </div>
+          </div>
+        </li>
+
+        <li><a href="scholarships.html" data-i18n="nav_scholarships">Scholarships</a></li>
+        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </nav>
+</header>
+
+<section class="dep-page">
+  <div class="dep-container">
+
+    <h1 class="dep-title" id="deptTitle"></h1>
+    
+
+    <div class="dep-box">
+      <h3 data-i18n="department_description">Department Description</h3>
+      <p id="deptDescription"></p>
+    </div>
+
+    <div class="dep-block">
+      <h3 data-i18n="subjects">Subjects</h3>
+      <div class="subjects-row" id="deptSubjects"></div>
+    </div>
+
+    <div class="dep-block">
+      <h3 data-i18n="lowest_acceptance_mark">Lowest acceptance mark</h3>
+      <div class="marks-row" id="deptMarks"></div>
+    </div>
+
+    <div class="dep-block">
+      <h3 data-i18n="study_years">Study years</h3>
+      <div class="long-box" id="deptYears"></div>
+    </div>
+
+    <div class="dep-block">
+      <h3 data-i18n="job_opportunities_after_graduation">Job opportunities after graduation</h3>
+      <div class="jobs-row" id="deptJobs"></div>
+    </div>
+
+    <div class="dep-block">
+  <h3 data-i18n="college_location">College location</h3>
+  <div class="map-box" id="deptLocation"></div>
+</div>
+
+    <div class="dep-block">
+      <h3 data-i18n="official_website">Official website</h3>
+      <div class="website-box">
+        <a id="deptWebsiteLink" class="web-link" href="#"></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<script defer src="inst-dept.js"></script>
+</body>
+</html>

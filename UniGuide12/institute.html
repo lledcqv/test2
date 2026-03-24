@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="nav_institute">Institutes – UniGuide Kurdistan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links left">
+        <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+        <li><a href="university.html" data-i18n="nav_university">University</a></li>
+        <li><a href="institute.html" class="active" data-i18n="nav_institute">Institute</a></li>
+      </ul>
+
+      <div class="logo">
+        <img src="Photos/Ministry Logo.PNG" alt="UniGuide Logo">
+      </div>
+
+      <ul class="nav-links right">
+        <li class="lang-switch-container">
+          <div class="modern-language-dropdown">
+            <button class="lang-dropdown-btn" type="button">
+              <span>English</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+
+            <div class="lang-dropdown-menu">
+              <button class="lang-dropdown-item" type="button" data-lang="en">
+                <span>English</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ku">
+                <span>کوردی</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+              <button class="lang-dropdown-item" type="button" data-lang="ar">
+                <span>العربية</span>
+                <span class="lang-check"><i class="fas fa-check"></i></span>
+              </button>
+            </div>
+          </div>
+        </li>
+
+        <li><a href="scholarships.html" data-i18n="nav_scholarships">Scholarships</a></li>
+        <li><a href="about.html" data-i18n="nav_about">About</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </div>
+  </nav>
+</header>
+
+<section class="uni-page">
+  <div class="uni-container">
+
+    <div class="uni-tabs">
+      <button class="uni-tab active" data-tab="all" data-i18n="filter_all">All</button>
+      <button class="uni-tab" data-tab="erbil" data-i18n="city_erbil">Erbil</button>
+      <button class="uni-tab" data-tab="suli" data-i18n="city_sulaimani">Sulaimani</button>
+      <button class="uni-tab" data-tab="duhok" data-i18n="city_duhok">Duhok</button>
+    </div>
+
+    <div class="uni-tabs" style="margin-top:10px;">
+      <button class="sector-tab active" data-sector="all" data-i18n="filter_all">All</button>
+      <button class="sector-tab" data-sector="public" data-i18n="sector_public">Public</button>
+      <button class="sector-tab" data-sector="private" data-i18n="sector_private">Private</button>
+    </div>
+
+    <div class="uni-search-wrap">
+      <form class="search-box uni-search" onsubmit="return false;">
+        <input id="uniSearchInput" type="text" data-i18n-placeholder="search_institute" placeholder="Search institute." />
+        <button type="submit"><i class="fa fa-search"></i></button>
+      </form>
+    </div>
+
+    <div class="uni-grid" id="uniGrid"></div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+<script src="data-ui.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    if (window.location.pathname.includes("university")) {
+      renderUniversityList();
+    }
+    if (window.location.pathname.includes("institute")) {
+      renderInstituteList();
+    }
+  });
+</script>
+
+</body>
+</html>

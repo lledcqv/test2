@@ -1,0 +1,1165 @@
+{
+  "meta": {
+    "project": "UniGuide Kurdistan",
+    "purpose": "Translate the whole project UI outside ug_data.json, and track hardcoded content that should later move into data files.",
+    "languages": [
+      "en",
+      "ar",
+      "ku"
+    ],
+    "notes": [
+      "ug_data.json already contains the academic data source.",
+      "This file is for fixed UI text and hardcoded page content outside ug_data.json.",
+      "Translate the values under each key into ar and ku.",
+      "Where a section is marked hardcoded_content, consider moving it into a future scholarship/institute JSON file later."
+    ]
+  },
+  "ui": {
+    "site_title": {
+      "en": "UniGuide Kurdistan",
+      "ku": "یونیگاید کوردستان",
+      "ar": "UniGuide كردستان"
+    },
+    "nav_home": {
+      "en": "Home",
+      "ku": "ماڵەوە",
+      "ar": "الرئيسية"
+    },
+    "nav_university": {
+      "en": "University",
+      "ku": "زانکۆ",
+      "ar": "جامعة"
+    },
+    "nav_institute": {
+      "en": "Institute",
+      "ku": "پەیمانگا",
+      "ar": "معهد"
+    },
+    "nav_scholarships": {
+      "en": "Scholarships",
+      "ku": "سکۆلەرشیپ",
+      "ar": "المنح الدراسية"
+    },
+    "nav_about": {
+      "en": "About",
+      "ku": "دەربارەی",
+      "ar": "عن"
+    },
+    "nav_contact": {
+      "en": "Contact",
+      "ku": "پەیوەندی",
+      "ar": "اتصال"
+    },
+    "hero_title": {
+      "en": "UniGuide Kurdistan",
+      "ku": "یونیگاید کوردستان",
+      "ar": "UniGuide كردستان"
+    },
+    "hero_subtitle": {
+      "en": "Transform aspirations into achievements. Search smarter, decide faster and find the education that fits your dreams.",
+      "ku": "گۆڕینی ئاواتەکان بۆ دەستکەوت. زیرەکتر بگەڕێ، خێراتر بڕیار بدە و ئەو پەروەردەیە بدۆزەرەوە کە لەگەڵ خەونەکانتدا بگونجێت.",
+      "ar": "تحويل الطموحات إلى إنجازات. ابحث بشكل أكثر ذكاءً، وقرر بشكل أسرع، واعثر على التعليم الذي يناسب أحلامك."
+    },
+    "search_universities_institutes": {
+      "en": "Search universities, institutes...",
+      "ku": "گەڕان بەدوای زانکۆ، پەیمانگاکان...",
+      "ar": "بحث في الجامعات والمعاهد..."
+    },
+    "search_university": {
+      "en": "Search university...",
+      "ku": "گەڕان بەدوای زانکۆدا...",
+      "ar": "بحث في الجامعة..."
+    },
+    "search_institute": {
+      "en": "Search institute...",
+      "ku": "گەڕان بەدوای پەیمانگادا...",
+      "ar": "بحث في المعهد..."
+    },
+    "filter_all": {
+      "en": "All",
+      "ku": "گشت",
+      "ar": "الجميع"
+    },
+    "city_erbil": {
+      "en": "Erbil",
+      "ku": "هەولێر",
+      "ar": "أربيل"
+    },
+    "city_sulaimani": {
+      "en": "Sulaimani",
+      "ku": "سلێمانی",
+      "ar": "السليمانية"
+    },
+    "city_duhok": {
+      "en": "Duhok",
+      "ku": "دهۆک",
+      "ar": "دهوك"
+    },
+    "sector_public": {
+      "en": "Public",
+      "ku": "گشتی",
+      "ar": "عام"
+    },
+    "sector_private": {
+      "en": "Private",
+      "ku": "تایبەت",
+      "ar": "خاص"
+    },
+    "department_default_title": {
+      "en": "Department",
+      "ku": "بەش",
+      "ar": "قسم"
+    },
+    "department_description": {
+      "en": "Department Description",
+      "ku": "وەسفکردنی بەش",
+      "ar": "وصف القسم"
+    },
+    "subjects": {
+      "en": "Subjects",
+      "ku": "بابەتەکان",
+      "ar": "المواد الدراسية"
+    },
+    "lowest_acceptance_mark": {
+      "en": "Lowest acceptance mark",
+      "ku": "کەمترین نمرەی وەرگرتن",
+      "ar": "أدنى علامة قبول"
+    },
+    "study_years": {
+      "en": "Study years",
+      "ku": "ساڵانی خوێندن",
+      "ar": "سنوات الدراسة"
+    },
+    "job_opportunities_after_graduation": {
+      "en": "Job opportunities after graduation",
+      "ku": "هەلی کار دوای تەواوکردنی خوێندن",
+      "ar": "فرص العمل بعد التخرج"
+    },
+    "college_location": {
+      "en": "College location",
+      "ku": "شوێنی کۆلێژ",
+      "ar": "موقع الكلية"
+    },
+    "university_website": {
+      "en": "University website",
+      "ku": "ماڵپەڕی زانکۆ",
+      "ar": "موقع الجامعة"
+    },
+    "zankoline_label": {
+      "en": "Zankoline",
+      "ku": "زانکۆلاین",
+      "ar": "زانكولين"
+    },
+    "parallel_label": {
+      "en": "Parallel",
+      "ku": "هاوتەریب",
+      "ar": "موازي"
+    },
+    "night_label": {
+      "en": "Night",
+      "ku": "شەو",
+      "ar": "مسائي"
+    },
+    "years_suffix": {
+      "en": "Years",
+      "ku": "ساڵ",
+      "ar": "سنوات"
+    },
+    "no_jobs_added_yet": {
+      "en": "No jobs added yet.",
+      "ku": "هێشتا هیچ هەلی کارێک زیاد نەکراوە.",
+      "ar": "لم تتم إضافة أي وظائف حتى الآن."
+    },
+    "location_not_added_yet": {
+      "en": "Location not added yet",
+      "ku": "هێشتا شوێنەکە زیاد نەکراوە",
+      "ar": "لم تتم إضافة الموقع بعد"
+    },
+    "website_not_added_yet": {
+      "en": "Website not added yet",
+      "ku": "هێشتا ماڵپەڕ زیاد نەکراوە",
+      "ar": "لم تتم إضافة الموقع بعد"
+    },
+    "map_placeholder": {
+      "en": "Map placeholder",
+      "ku": "شوێنی نەخشە",
+      "ar": "مكان الخريطة"
+    },
+    "paste_university_website_here": {
+      "en": "Paste the university website link here",
+      "ku": "لینکی ماڵپەڕی زانکۆ لێرەدا لێبدە",
+      "ar": "الصق رابط موقع الجامعة هنا"
+    },
+    "back": {
+      "en": "Back",
+      "ku": "گەڕانەوە",
+      "ar": "رجوع"
+    },
+    "who_can_apply": {
+      "en": "Who can apply?",
+      "ku": "کێ دەتوانێت داواکاری پێشکەش بکات؟",
+      "ar": "من يمكنه التقديم؟"
+    },
+    "what_does_it_cover": {
+      "en": "What does it cover?",
+      "ku": "چی دەگرێتەوە؟",
+      "ar": "ماذا تغطي؟"
+    },
+    "duration": {
+      "en": "Duration",
+      "ku": "ماوە",
+      "ar": "المدة"
+    },
+    "required_documents": {
+      "en": "Required documents",
+      "ku": "بەڵگەنامەی پێویست",
+      "ar": "المستندات المطلوبة"
+    },
+    "when_to_apply": {
+      "en": "When to apply?",
+      "ku": "کەی داواکاری پێشکەش بکەین؟",
+      "ar": "متى يتم التقديم؟"
+    },
+    "why_this_is_strong_for_you": {
+      "en": "Why this is strong for you",
+      "ku": "بۆچی ئەمە بۆ تۆ بەهێزە",
+      "ar": "لماذا هذا مناسب لك"
+    },
+    "scholarship_website": {
+      "en": "Scholarship website",
+      "ku": "ماڵپەڕی سکۆلەرشیپ",
+      "ar": "موقع المنحة"
+    },
+    "open": {
+      "en": "Open",
+      "ku": "کردنەوە",
+      "ar": "فتح"
+    },
+    "country_germany": {
+      "en": "Germany",
+      "ku": "ئەڵمانیا",
+      "ar": "ألمانيا"
+    },
+    "country_usa": {
+      "en": "USA",
+      "ku": "ئەمریکا",
+      "ar": "الولايات المتحدة"
+    },
+    "country_turkey": {
+      "en": "Turkey",
+      "ku": "تورکیا",
+      "ar": "تركيا"
+    },
+    "country_uae": {
+      "en": "UAE",
+      "ku": "ئیمارات",
+      "ar": "الإمارات"
+    },
+    "country_glengarry": {
+      "en": "Glengarry",
+      "ku": "گلێنگاری",
+      "ar": "غلينغاري"
+    },
+    "error_cannot_load_ug_data": {
+      "en": "Cannot load data/ug_data.json",
+      "ku": "ناتوانرێت data/ug_data.json باربکرێت",
+      "ar": "لا يمكن تحميل البيانات"
+    },
+    "placeholder_scholarship_requirements": {
+      "en": "Placeholder: eligibility, deadline, benefits, required documents. Replace with real info.",
+      "ku": "شوێنگرەوە: شایستەیی، وادەی کۆتایی، سوودەکان، بەڵگەنامەی پێویست. بە زانیاری ڕاستەقینە بیگۆڕە.",
+      "ar": "نموذج: الأهلية، الموعد النهائي، المزايا، المستندات المطلوبة. استبدلها بمعلومات حقيقية."
+    },
+    "placeholder_scholarship_timeline": {
+      "en": "Placeholder: requirements, timeline, fields, and how to apply.",
+      "ku": "شوێنگرەوە: پێداویستییەکان، کات، بوارەکان، و چۆنیەتی پێشکەشکردن.",
+      "ar": "نموذج: المتطلبات، الجدول الزمني، المجالات، وكيفية التقديم."
+    },
+    "placeholder_scholarship_steps": {
+      "en": "Placeholder: requirements, timeline, and application steps.",
+      "ku": "شوێنگرەوە: پێداویستییەکان، کات، و هەنگاوەکانی پێشکەشکردن.",
+      "ar": "نموذج: المتطلبات، الجدول الزمني، وخطوات التقديم."
+    },
+    "placeholder_details": {
+      "en": "Placeholder details.",
+      "ku": "وردەکارییەکانی شوێنگرەوە.",
+      "ar": "تفاصيل نموذجية."
+    },
+    "department_details_will_be_added_soon": {
+      "en": "Department details will be added soon.",
+      "ku": "بەم زووانە وردەکارییەکانی بەش زیاد دەکرێت.",
+      "ar": "سيتم إضافة تفاصيل القسم قريباً."
+    },
+    "select_department_from_institute_page": {
+      "en": "Select a department from the Institute page.",
+      "ku": "لە لاپەڕەی پەیمانگا بەشێک هەڵبژێرە.",
+      "ar": "اختر قسماً من صفحة المعهد."
+    },
+    "official_website": {
+      "en": "Official website",
+      "ku": "ماڵپەڕی فەرمی",
+      "ar": "الموقع الرسمي"
+    },
+    "about_title": {
+      "en": "About UniGuide Kurdistan",
+      "ku": "دەربارەی یونیگاید کوردستان",
+      "ar": "حول UniGuide كردستان"
+    },
+    "about_mission_title": {
+      "en": "Our Mission",
+      "ku": "ئەرکی ئێمە",
+      "ar": "مهمتنا"
+    },
+    "about_mission_text": {
+      "en": "UniGuide Kurdistan is dedicated to helping students in the Kurdistan Region find the right educational path. We provide comprehensive information about universities, institutes, and scholarships to help students make informed decisions about their future.",
+      "ku": "یونیگاید کوردستان تەرخانکراوە بۆ یارمەتیدانی خوێندکاران لە هەرێمی کوردستان بۆ دۆزینەوەی ڕێگای پەروەردەیی ڕاست. ئێمە زانیارییەکی گشتگیر دەربارەی زانکۆ و پەیمانگا و سکۆلەرشیپەکان دابین دەکەین بۆ یارمەتیدانی خوێندکاران لە بڕیاردانێکی ئاگادارانە دەربارەی داهاتوویان.",
+      "ar": "UniGuide كردستان مكرس لمساعدة الطلاب في إقليم كردستان في العثور على المسار التعليمي الصحيح. نقدم معلومات شاملة عن الجامعات والمعاهد والمنح الدراسية لمساعدة الطلاب على اتخاذ قرارات مستنيرة بشأن مستقبلهم."
+    },
+    "about_vision_title": {
+      "en": "Our Vision",
+      "ku": "بینی ئێمە",
+      "ar": "رؤيتنا"
+    },
+    "about_vision_text": {
+      "en": "To become the most trusted educational guidance platform in the Kurdistan Region, connecting students with opportunities that match their aspirations and abilities.",
+      "ku": "بۆ ئەوەی ببینە باوەڕپێکراوترین پلاتفۆڕمی ڕێنمایی پەروەردەیی لە هەرێمی کوردستان، خوێندکاران بە دەرفەتەکانەوە پەیوەند بدات کە لەگەڵ ئاوات و تواناکانیان دەگونجێت.",
+      "ar": "لنصبح منصة التوجيه التعليمي الأكثر ثقة في إقليم كردستان، وربط الطلاب بالفرص التي تتناسب مع تطلعاتهم وقدراتهم."
+    },
+    "about_what_we_offer_title": {
+      "en": "What We Offer",
+      "ku": "ئەوەی پێشکەشی دەکەین",
+      "ar": "ماذا نقدم"
+    },
+    "about_offer_1": {
+      "en": "Complete database of universities and institutes in Kurdistan",
+      "ku": "بنکەدراوەی تەواوی زانکۆ و پەیمانگاکانی کوردستان",
+      "ar": "قاعدة بيانات كاملة للجامعات والمعاهد في كردستان"
+    },
+    "about_offer_2": {
+      "en": "Detailed department information with acceptance marks",
+      "ku": "زانیاری وردی بەشەکان لەگەڵ نمرەکانی وەرگرتن",
+      "ar": "معلومات تفصيلية عن الأقسام مع علامات القبول"
+    },
+    "about_offer_3": {
+      "en": "Scholarship opportunities for local and international study",
+      "ku": "دەرفەتەکانی سکۆلەرشیپ بۆ خوێندنی ناوخۆیی و نێودەوڵەتی",
+      "ar": "فرص المنح الدراسية للدراسة المحلية والدولية"
+    },
+    "about_offer_4": {
+      "en": "Career guidance and job prospects for graduates",
+      "ku": "ڕێنمایی پیشەیی و دەرفەتەکانی کار بۆ دەرچووان",
+      "ar": "التوجيه المهني وفرص العمل للخريجين"
+    },
+    "about_offer_5": {
+      "en": "Multi-language support (English, Kurdish, Arabic)",
+      "ku": "پشتیوانی فرەزمان (ئینگلیزی، کوردی، عەرەبی)",
+      "ar": "دعم متعدد اللغات (الإنجليزية، الكردية، العربية)"
+    },
+    "about_team_title": {
+      "en": "Our Team",
+      "ku": "تیمی ئێمە",
+      "ar": "فريقنا"
+    },
+    "about_team_text": {
+      "en": "UniGuide Kurdistan is developed by a team of educators, developers, and career counselors who are passionate about education and student success in the Kurdistan Region.",
+      "ku": "یونیگاید کوردستان لەلایەن تیمێک لە پەروەردەکاران و پەرەپێدەران و ڕاوێژکاری پیشەیی پەرەپێدراوە کە حەزیان لە پەروەردە و سەرکەوتنی خوێندکارانە لە هەرێمی کوردستان.",
+      "ar": "تم تطوير UniGuide كردستان بواسطة فريق من المعلمين والمطورين والمستشارين المهنيين المتحمسين للتعليم ونجاح الطلاب في إقليم كردستان."
+    },
+    "contact_title": {
+      "en": "Contact Us",
+      "ku": "پەیوەندیمان پێوە بکە",
+      "ar": "اتصل بنا"
+    },
+    "contact_info_title": {
+      "en": "Get in Touch",
+      "ku": "پەیوەندی بکە",
+      "ar": "تواصل معنا"
+    },
+    "contact_address_title": {
+      "en": "Address",
+      "ku": "ناونیشان",
+      "ar": "العنوان"
+    },
+    "contact_address": {
+      "en": "Erbil, Kurdistan Region, Iraq",
+      "ku": "هەولێر، هەرێمی کوردستان، عێراق",
+      "ar": "أربيل، إقليم كردستان، العراق"
+    },
+    "contact_phone_title": {
+      "en": "Phone",
+      "ku": "تەلەفۆن",
+      "ar": "الهاتف"
+    },
+    "contact_email_title": {
+      "en": "Email",
+      "ku": "ئیمەیل",
+      "ar": "البريد الإلكتروني"
+    },
+    "contact_hours_title": {
+      "en": "Working Hours",
+      "ku": "کاتی کارکردن",
+      "ar": "ساعات العمل"
+    },
+    "contact_hours": {
+      "en": "Sunday - Thursday: 9:00 AM - 5:00 PM",
+      "ku": "یەکشەممە - پێنجشەممە: ٩:٠٠ - ١٧:٠٠",
+      "ar": "الأحد - الخميس: ٩:٠٠ صباحاً - ٥:٠٠ مساءً"
+    },
+    "contact_follow_title": {
+      "en": "Follow Us",
+      "ku": "شوێنمان بکەوە",
+      "ar": "تابعنا"
+    },
+    "contact_form_title": {
+      "en": "Send Us a Message",
+      "ku": "پەیامێکمان بنێرە",
+      "ar": "أرسل لنا رسالة"
+    },
+    "contact_form_name": {
+      "en": "Your Name",
+      "ku": "ناوی تۆ",
+      "ar": "اسمك"
+    },
+    "contact_form_email": {
+      "en": "Email Address",
+      "ku": "ناونیشانی ئیمەیل",
+      "ar": "عنوان البريد الإلكتروني"
+    },
+    "contact_form_subject": {
+      "en": "Subject",
+      "ku": "بابەت",
+      "ar": "الموضوع"
+    },
+    "contact_form_message": {
+      "en": "Message",
+      "ku": "پەیام",
+      "ar": "الرسالة"
+    },
+    "contact_form_send": {
+      "en": "Send Message",
+      "ku": "پەیامەکە بنێرە",
+      "ar": "أرسل الرسالة"
+    },
+    "contact_form_success": {
+      "en": "Thank you! Your message has been sent.",
+      "ku": "سوپاس! پەیامەکەت نێردرا.",
+      "ar": "شكراً! تم إرسال رسالتك."
+    },
+    "contact_map_title": {
+      "en": "Find Us",
+      "ku": "ئێمە بدۆزەرەوە",
+      "ar": "موقعنا"
+    }
+  },
+  "hardcoded_content": {
+    "institutes": {
+      "department_groups": [
+        {
+          "key": "information_technology",
+          "title": {
+            "en": "Department of Information Technology",
+            "ku": "بەشی تەکنەلۆژیای زانیاری",
+            "ar": "قسم تكنولوجيا المعلومات"
+          },
+          "departments": [
+            {
+              "key": "computer-networks",
+              "name": {
+                "en": "Computer Networks",
+                "ku": "تۆڕەکانی کۆمپیوتەر",
+                "ar": "شبكات الحاسوب"
+              }
+            },
+            {
+              "key": "software-applications",
+              "name": {
+                "en": "Software Applications",
+                "ku": "بەرنامەکانی نەرمەکاڵا",
+                "ar": "تطبيقات البرمجيات"
+              }
+            },
+            {
+              "key": "database-systems",
+              "name": {
+                "en": "Database Systems",
+                "ku": "سیستەمی بنکەدراوە",
+                "ar": "أنظمة قواعد البيانات"
+              }
+            }
+          ]
+        },
+        {
+          "key": "business_administration",
+          "title": {
+            "en": "Department of Business Administration",
+            "ku": "بەشی کارگێڕی بازرگانی",
+            "ar": "قسم إدارة الأعمال"
+          },
+          "departments": [
+            {
+              "key": "accounting",
+              "name": {
+                "en": "Accounting",
+                "ku": "ژمێریاری",
+                "ar": "محاسبة"
+              }
+            },
+            {
+              "key": "marketing",
+              "name": {
+                "en": "Marketing",
+                "ku": "بەبازاڕکردن",
+                "ar": "تسويق"
+              }
+            },
+            {
+              "key": "management",
+              "name": {
+                "en": "Management",
+                "ku": "بەڕێوەبردن",
+                "ar": "إدارة"
+              }
+            }
+          ]
+        },
+        {
+          "key": "medical_lab_technology",
+          "title": {
+            "en": "Department of Medical Lab Technology",
+            "ku": "بەشی تەکنەلۆژیای تاقیگەی پزیشکی",
+            "ar": "قسم تكنولوجيا المختبرات الطبية"
+          },
+          "departments": [
+            {
+              "key": "hematology",
+              "name": {
+                "en": "Hematology",
+                "ku": "خوێنزانی",
+                "ar": "أمراض الدم"
+              }
+            },
+            {
+              "key": "microbiology",
+              "name": {
+                "en": "Microbiology",
+                "ku": "مایکرۆبایۆلۆجی",
+                "ar": "علم الأحياء الدقيقة"
+              }
+            },
+            {
+              "key": "biochemistry",
+              "name": {
+                "en": "Biochemistry",
+                "ku": "بایۆکیمیا",
+                "ar": "الكيمياء الحيوية"
+              }
+            }
+          ]
+        },
+        {
+          "key": "engineering_technology",
+          "title": {
+            "en": "Department of Engineering Technology",
+            "ku": "بەشی تەکنەلۆژیای ئەندازیاری",
+            "ar": "قسم التكنولوجيا الهندسية"
+          },
+          "departments": [
+            {
+              "key": "civil-technology",
+              "name": {
+                "en": "Civil Technology",
+                "ku": "تەکنەلۆژیای مەدەنی",
+                "ar": "التكنولوجيا المدنية"
+              }
+            },
+            {
+              "key": "electrical-technology",
+              "name": {
+                "en": "Electrical Technology",
+                "ku": "تەکنەلۆژیای کارەبایی",
+                "ar": "التكنولوجيا الكهربائية"
+              }
+            },
+            {
+              "key": "mechanical-technology",
+              "name": {
+                "en": "Mechanical Technology",
+                "ku": "تەکنەلۆژیای میکانیکی",
+                "ar": "التكنولوجيا الميكانيكية"
+              }
+            }
+          ]
+        }
+      ],
+      "department_details": {
+        "computer-networks": {
+          "title": {
+            "en": "Computer Networks",
+            "ku": "تۆڕەکانی کۆمپیوتەر",
+            "ar": "شبكات الحاسوب"
+          },
+          "description": {
+            "en": "Focuses on networking fundamentals, routing/switching, protocols, and basic security.",
+            "ku": "گرنگی بە بنەماکانی تۆڕکردن، ڕێڕەو/گۆڕین، پرۆتۆکۆڵەکان و ئاسایشی بنەڕەتی دەدات.",
+            "ar": "يركز على أساسيات الشبكات والتوجيه/التبديل والبروتوكولات والأمن الأساسي."
+          },
+          "subjects": [
+            {
+              "en": "Data Structures",
+              "ku": "پێکهاتەکانی داتا",
+              "ar": "هياكل البيانات"
+            },
+            {
+              "en": "Algorithms",
+              "ku": "ئەلگۆریتمەکان",
+              "ar": "الخوارزميات"
+            },
+            {
+              "en": "Database",
+              "ku": "بنکەدراوە",
+              "ar": "قواعد البيانات"
+            },
+            {
+              "en": "Networks",
+              "ku": "تۆڕەکان",
+              "ar": "الشبكات"
+            }
+          ],
+          "marks": {
+            "zankoline": "87",
+            "parallel": "87"
+          },
+          "years": "4",
+          "jobs": [
+            {
+              "title": {
+                "en": "Software Developer",
+                "ku": "گەشەپێدەری نەرمەکاڵا",
+                "ar": "مطور برمجيات"
+              },
+              "desc": {
+                "en": "Build websites, apps, and systems.",
+                "ku": "دروستکردنی ماڵپەڕ و ئەپ و سیستەم.",
+                "ar": "بناء مواقع الويب والتطبيقات والأنظمة."
+              }
+            },
+            {
+              "title": {
+                "en": "Network Engineer",
+                "ku": "ئەندازیاری تۆڕ",
+                "ar": "مهندس شبكات"
+              },
+              "desc": {
+                "en": "Design and maintain network infrastructure.",
+                "ku": "دیزاین و پاراستنی ژێرخانی تۆڕ.",
+                "ar": "تصميم وصيانة البنية التحتية للشبكة."
+              }
+            },
+            {
+              "title": {
+                "en": "IT Support",
+                "ku": "پشتگیری تەکنیکی",
+                "ar": "دعم تقني"
+              },
+              "desc": {
+                "en": "Support systems, users, and troubleshooting.",
+                "ku": "پشتگیری سیستەم و بەکارهێنەران و چارەسەرکردنی کێشەکان.",
+                "ar": "دعم الأنظمة والمستخدمين وحل المشكلات."
+              }
+            }
+          ]
+        },
+        "software-applications": {
+          "title": {
+            "en": "Software Applications",
+            "ku": "بەرنامەکانی نەرمەکاڵا",
+            "ar": "تطبيقات البرمجيات"
+          },
+          "description": {
+            "en": "Covers building applications, UI basics, programming concepts, and real-world software tools.",
+            "ku": "بەرنامەکانی دروستکردنی، بنەماکانی UI، چەمکەکانی بەرنامەسازی و ئامرازەکانی نەرمەکاڵا دەگرێتەوە.",
+            "ar": "يغطي بناء التطبيقات، وأساسيات واجهة المستخدم، ومفاهيم البرمجة، وأدوات البرمجيات العملية."
+          }
+        },
+        "database-systems": {
+          "title": {
+            "en": "Database Systems",
+            "ku": "سیستەمی بنکەدراوە",
+            "ar": "أنظمة قواعد البيانات"
+          },
+          "description": {
+            "en": "Studies data modeling, SQL, database design, and how systems store and manage information.",
+            "ku": "لێکۆڵینەوە لە مۆدێلکردنی داتا، SQL، دیزاینی بنکەدراوە و چۆنیەتی هەڵگرتن و بەڕێوەبردنی زانیاری.",
+            "ar": "يدرس نمذجة البيانات وSQL وتصميم قواعد البيانات وكيفية تخزين وإدارة المعلومات."
+          }
+        },
+        "accounting": {
+          "title": {
+            "en": "Accounting",
+            "ku": "ژمێریاری",
+            "ar": "محاسبة"
+          },
+          "description": {
+            "en": "Covers financial records, reporting, and basic accounting principles used in organizations.",
+            "ku": "تۆمارە داراییەکان، ڕاپۆرتکردن و بنەما سەرەکییەکانی ژمێریاری دەگرێتەوە.",
+            "ar": "يغطي السجلات المالية وإعداد التقارير ومبادئ المحاسبة الأساسية."
+          }
+        },
+        "marketing": {
+          "title": {
+            "en": "Marketing",
+            "ku": "بەبازاڕکردن",
+            "ar": "تسويق"
+          },
+          "description": {
+            "en": "Studies branding, customer behavior, promotions, and marketing strategy.",
+            "ku": "لێکۆڵینەوە لە براندکردن، هەڵسوکەوتی کڕیار، بانگەشەکردن، و ستراتیژی بازاڕکردن.",
+            "ar": "يدرس العلامات التجارية وسلوك العملاء والترويج واستراتيجية التسويق."
+          }
+        },
+        "management": {
+          "title": {
+            "en": "Management",
+            "ku": "بەڕێوەبردن",
+            "ar": "إدارة"
+          },
+          "description": {
+            "en": "Focuses on leadership, planning, organizing teams, and decision-making in businesses.",
+            "ku": "گرنگی بە سەرکردایەتی و پلاندانان و ڕێکخستنی تیمەکان و بڕیاردان لە بازرگانیدا.",
+            "ar": "يركز على القيادة والتخطيط وتنظيم الفرق واتخاذ القرارات في الأعمال."
+          }
+        },
+        "hematology": {
+          "title": {
+            "en": "Hematology",
+            "ku": "خوێنزانی",
+            "ar": "أمراض الدم"
+          },
+          "description": {
+            "en": "Studies blood-related lab analysis and diagnostic procedures.",
+            "ku": "لێکۆڵینەوە لە شیکاری تاقیگەیی پەیوەست بە خوێن و ڕێکارەکانی دەستنیشانکردن.",
+            "ar": "يدرس التحاليل المخبرية المتعلقة بالدم وإجراءات التشخيص."
+          }
+        },
+        "microbiology": {
+          "title": {
+            "en": "Microbiology",
+            "ku": "مایکرۆبایۆلۆجی",
+            "ar": "علم الأحياء الدقيقة"
+          },
+          "description": {
+            "en": "Covers microorganisms, lab testing methods, and infection-related diagnostics.",
+            "ku": "وردە زیندەوەران، شێوازەکانی تاقیکردنەوەی تاقیگە، و دەستنیشانکردنی پەیوەست بە هەوکردن.",
+            "ar": "يغطي الكائنات الدقيقة وطرق الاختبارات المخبرية والتشخيصات المتعلقة بالعدوى."
+          }
+        },
+        "biochemistry": {
+          "title": {
+            "en": "Biochemistry",
+            "ku": "بایۆکیمیا",
+            "ar": "الكيمياء الحيوية"
+          },
+          "description": {
+            "en": "Focuses on chemical processes in the body and lab tests used for diagnosis.",
+            "ku": "گرنگی بە پرۆسەی کیمیایی لە جەستە و تاقیکردنەوە تاقیگەییەکان بۆ دەستنیشانکردن.",
+            "ar": "يركز على العمليات الكيميائية في الجسم والفحوصات المخبرية للتشخيص."
+          }
+        },
+        "civil-technology": {
+          "title": {
+            "en": "Civil Technology",
+            "ku": "تەکنەلۆژیای مەدەنی",
+            "ar": "التكنولوجيا المدنية"
+          },
+          "description": {
+            "en": "Covers construction basics, materials, surveying fundamentals, and technical civil work.",
+            "ku": "بنەماکانی بیناسازی، کەرەستە، بنەماکانی ڕووپێوی، و کاری مەدەنی تەکنیکی.",
+            "ar": "يغطي أساسيات البناء والمواد وأساسيات المساحة والأعمال المدنية الفنية."
+          }
+        },
+        "electrical-technology": {
+          "title": {
+            "en": "Electrical Technology",
+            "ku": "تەکنەلۆژیای کارەبایی",
+            "ar": "التكنولوجيا الكهربائية"
+          },
+          "description": {
+            "en": "Introduces circuits, electrical systems, safety, and technical electrical applications.",
+            "ku": "بازنە و سیستەمی کارەبایی و سەلامەتی و بەکارهێنانی تەکنیکی کارەبایی.",
+            "ar": "يقدم الدوائر والأنظمة الكهربائية والسلامة والتطبيقات الكهربائية التقنية."
+          }
+        },
+        "mechanical-technology": {
+          "title": {
+            "en": "Mechanical Technology",
+            "ku": "تەکنەلۆژیای میکانیکی",
+            "ar": "التكنولوجيا الميكانيكية"
+          },
+          "description": {
+            "en": "Covers machines, maintenance basics, manufacturing concepts, and mechanical systems.",
+            "ku": "ئامێرەکان، بنەماکانی چاککردنەوە، چەمکەکانی بەرهەمهێنان، و سیستەمی میکانیکی.",
+            "ar": "يغطي الآلات وأساسيات الصيانة ومفاهيم التصنيع والأنظمة الميكانيكية."
+          }
+        }
+      }
+    },
+    "scholarships": {
+      "filters": [
+        {
+          "key": "all",
+          "label": {
+            "en": "All",
+            "ku": "گشت",
+            "ar": "الجميع"
+          }
+        },
+        {
+          "key": "germany",
+          "label": {
+            "en": "Germany",
+            "ku": "ئەڵمانیا",
+            "ar": "ألمانيا"
+          }
+        },
+        {
+          "key": "usa",
+          "label": {
+            "en": "USA",
+            "ku": "ئەمریکا",
+            "ar": "الولايات المتحدة"
+          }
+        },
+        {
+          "key": "turkey",
+          "label": {
+            "en": "Turkey",
+            "ku": "تورکیا",
+            "ar": "تركيا"
+          }
+        },
+        {
+          "key": "uae",
+          "label": {
+            "en": "UAE",
+            "ku": "ئیمارات",
+            "ar": "الإمارات"
+          }
+        },
+        {
+          "key": "glengarry",
+          "label": {
+            "en": "Glengarry",
+            "ku": "گلێنگاری",
+            "ar": "غلينغاري"
+          }
+        }
+      ],
+      "cards": [
+        {
+          "id": "daad",
+          "country": "germany",
+          "title": {
+            "en": "DAAD Scholarship",
+            "ku": "سکۆلەرشیپی DAAD",
+            "ar": "منحة DAAD"
+          }
+        },
+        {
+          "id": "fulbright",
+          "country": "usa",
+          "title": {
+            "en": "Fulbright Program",
+            "ku": "پرۆگرامی فولبرایت",
+            "ar": "برنامج فولبرايت"
+          }
+        },
+        {
+          "id": "turkiye-burslari",
+          "country": "turkey",
+          "title": {
+            "en": "Türkiye Bursları",
+            "ku": "سکۆلەرشیپی تورکیا",
+            "ar": "المنح التركية"
+          }
+        },
+        {
+          "id": "uae-grants",
+          "country": "uae",
+          "title": {
+            "en": "UAE Grants",
+            "ku": "یارمەتییەکانی ئیمارات",
+            "ar": "المنح الإماراتية"
+          }
+        },
+        {
+          "id": "glengarry-award",
+          "country": "glengarry",
+          "title": {
+            "en": "Glengarry Award",
+            "ku": "خەڵاتی گلێنگاری",
+            "ar": "جائزة غلينغاري"
+          }
+        },
+        {
+          "id": "daad-2",
+          "country": "germany",
+          "title": {
+            "en": "DAAD Scholarship (2)",
+            "ku": "سکۆلەرشیپی DAAD (2)",
+            "ar": "منحة DAAD (2)"
+          }
+        }
+      ],
+      "detail_example": {
+        "title": {
+          "en": "DAFI Scholarship",
+          "ku": "سکۆلەرشیپی DAFI",
+          "ar": "منحة DAFI"
+        },
+        "intro": {
+          "en": "The DAFI Scholarship is a German-funded higher education program implemented by the German Academic Exchange Service (DAAD) in cooperation with UNHCR. It aims to support talented refugee students by providing access to higher education in their host countries.",
+          "ku": "سکۆلەرشیپی DAFI پرۆگرامێکی خوێندنی باڵایە کە لەلایەن ئەڵمانیاوە پارەدار دەکرێت و لەلایەن خزمەتگوزاری ئاڵوگۆڕی ئەکادیمی ئەڵمانیاوە (DAAD) بە هاوکاری لەگەڵ UNHCR جێبەجێ دەکرێت. ئامانجی پشتگیریکردنی خوێندکاری بەتوانای پەنابەرە لە ڕێگەی دابینکردنی دەستڕاگەیشتن بە خوێندنی باڵا لە وڵاتانی میوانداریان.",
+          "ar": "منحة DAFI هي برنامج للتعليم العالي ممول من ألمانيا وتنفذه هيئة التبادل الأكاديمي الألماني (DAAD) بالتعاون مع المفوضية السامية للأمم المتحدة لشؤون اللاجئين. ويهدف إلى دعم الطلاب اللاجئين الموهوبين من خلال توفير الوصول إلى التعليم العالي في البلدان المضيفة."
+        },
+        "who_intro": {
+          "en": "You are eligible if you:",
+          "ku": "تۆ شایستەیت ئەگەر:",
+          "ar": "أنت مؤهل إذا:"
+        },
+        "who_items": [
+          {
+            "en": "Are a recognized refugee (UNHCR registered)",
+            "ku": "پەنابەرێکی دانپێدانراو بیت (تۆمارکراوی UNHCR)",
+            "ar": "لاجئ معترف به (مسجل لدى المفوضية)"
+          },
+          {
+            "en": "Hold a valid refugee certificate",
+            "ku": "بڕوانامەی پەنابەری کارا هەبێت",
+            "ar": "لديك شهادة لاجئ سارية"
+          },
+          {
+            "en": "Have completed high school (or Bachelor for Master track)",
+            "ku": "ئامادەیی تەواو کردبێت (یان بەکالۆریۆس بۆ ماستەر)",
+            "ar": "أكملت الثانوية العامة (أو البكالوريوس للماجستير)"
+          },
+          {
+            "en": "Have strong academic performance",
+            "ku": "خاوەنی ئاستێکی ئەکادیمی بەهێز بیت",
+            "ar": "لديك أداء أكاديمي قوي"
+          },
+          {
+            "en": "Show leadership, volunteering, and community engagement",
+            "ku": "سەرکردایەتی و خۆبەخشی و بەشداری کۆمەڵایەتی نیشان بدەیت",
+            "ar": "تظهر القيادة والتطوع والمشاركة المجتمعية"
+          },
+          {
+            "en": "Are usually 18–28 years old (can vary slightly)",
+            "ku": "تەمەنت ١٨-٢٨ ساڵ بێت (دەکرێت کەمێک جیاواز بێت)",
+            "ar": "عمرك بين ١٨-٢٨ سنة (قد يختلف قليلاً)"
+          },
+          {
+            "en": "Do not have another full scholarship",
+            "ku": "سکۆلەرشیپێکی تری تەواوت نەبێت",
+            "ar": "ليس لديك منحة كاملة أخرى"
+          }
+        ],
+        "priority_intro": {
+          "en": "Priority is often given to:",
+          "ku": "زۆرجار ئەولەویەت دەدرێت بە:",
+          "ar": "عادة ما تعطى الأولوية لـ:"
+        },
+        "priority_items": [
+          {
+            "en": "Students with financial need",
+            "ku": "خوێندکارانی پێویستی داراییان هەیە",
+            "ar": "الطلاب ذوي الاحتياجات المالية"
+          },
+          {
+            "en": "Students active in community service",
+            "ku": "خوێندکارانی چالاک لە خزمەتکردنی کۆمەڵگا",
+            "ar": "الطلاب النشطون في خدمة المجتمع"
+          },
+          {
+            "en": "Female students and vulnerable groups",
+            "ku": "خوێندکارانی کچ و گرووپە لاوازەکان",
+            "ar": "الطالبات والفئات الضعيفة"
+          }
+        ],
+        "cover_items": [
+          {
+            "en": "Full tuition fees",
+            "ku": "کرێی خوێندنی تەواو",
+            "ar": "الرسوم الدراسية كاملة"
+          },
+          {
+            "en": "Monthly stipend",
+            "ku": "یارمەتی مانگانە",
+            "ar": "راتب شهري"
+          },
+          {
+            "en": "Accommodation support",
+            "ku": "پشتگیری شوێنی نیشتەجێبوون",
+            "ar": "دعم السكن"
+          },
+          {
+            "en": "Health insurance",
+            "ku": "بیمەی تەندروستی",
+            "ar": "التأمين الصحي"
+          },
+          {
+            "en": "Books & study materials",
+            "ku": "کتێب و کەرەستەی خوێندن",
+            "ar": "الكتب والمواد الدراسية"
+          },
+          {
+            "en": "Language courses (if needed)",
+            "ku": "خولی زمان (ئەگەر پێویست بوو)",
+            "ar": "دورات اللغة (إذا لزم الأمر)"
+          },
+          {
+            "en": "Psychosocial & academic support",
+            "ku": "پشتگیری دەروونی کۆمەڵایەتی و ئەکادیمی",
+            "ar": "الدعم النفسي والاجتماعي والأكاديمي"
+          }
+        ],
+        "duration_items": [
+          {
+            "en": "Bachelor: up to 4 years",
+            "ku": "بەکالۆریۆس: تا ٤ ساڵ",
+            "ar": "البكالوريوس: حتى ٤ سنوات"
+          },
+          {
+            "en": "Master: up to 2 years",
+            "ku": "ماستەر: تا ٢ ساڵ",
+            "ar": "الماجستير: حتى سنتين"
+          }
+        ],
+        "required_documents_items": [
+          {
+            "en": "UNHCR refugee certificate",
+            "ku": "بڕوانامەی پەنابەری UNHCR",
+            "ar": "شهادة لاجئ من المفوضية"
+          },
+          {
+            "en": "High school or university transcripts",
+            "ku": "وەرگێڕانی ئامادەیی یان زانکۆ",
+            "ar": "كشف درجات الثانوية أو الجامعة"
+          },
+          {
+            "en": "Personal statement / motivation letter",
+            "ku": "نامەی کەسی / نامەی پاڵنەر",
+            "ar": "بيان شخصي / رسالة تحفيزية"
+          },
+          {
+            "en": "CV",
+            "ku": "سی ڤی",
+            "ar": "السيرة الذاتية"
+          },
+          {
+            "en": "Recommendation letters",
+            "ku": "نامەی پێشنیار",
+            "ar": "رسائل التوصية"
+          },
+          {
+            "en": "Proof of community engagement",
+            "ku": "بەڵگەی بەشداریکردنی کۆمەڵگا",
+            "ar": "إثبات المشاركة المجتمعية"
+          },
+          {
+            "en": "ID / residency documents",
+            "ku": "بەڵگەنامەی ناسنامە / نیشتەجێبوون",
+            "ar": "وثائق الهوية / الإقامة"
+          }
+        ],
+        "when_items": [
+          {
+            "en": "Usually once per year",
+            "ku": "بەزۆری ساڵانە جارێک",
+            "ar": "عادة مرة واحدة في السنة"
+          },
+          {
+            "en": "Applications are announced through:",
+            "ku": "داواکارییەکان لە ڕێگەی:",
+            "ar": "يتم الإعلان عن الطلبات من خلال:"
+          },
+          {
+            "en": "UNHCR offices",
+            "ku": "نووسینگەکانی UNHCR",
+            "ar": "مكاتب المفوضية"
+          },
+          {
+            "en": "Partner NGOs",
+            "ku": "ڕێکخراوە ناحکومییە هاوبەشەکان",
+            "ar": "المنظمات غير الحكومية الشريكة"
+          },
+          {
+            "en": "Universities in Kurdistan",
+            "ku": "زانکۆکانی کوردستان",
+            "ar": "الجامعات في كردستان"
+          },
+          {
+            "en": "Local community organizations",
+            "ku": "ڕێکخراوە کۆمەڵایەتییە ناوخۆییەکان",
+            "ar": "منظمات المجتمع المحلي"
+          }
+        ],
+        "why_items": [
+          {
+            "en": "Strong volunteering & leadership",
+            "ku": "خۆبەخشی و سەرکردایەتی بەهێز",
+            "ar": "تطوع وقيادة قوية"
+          },
+          {
+            "en": "Experience with UNHCR-related programs",
+            "ku": "ئەزموونی هەبێت لە بەرنامەکانی پەیوەست بە UNHCR",
+            "ar": "خبرة في البرامج المتعلقة بالمفوضية"
+          },
+          {
+            "en": "Academic path in Computer Science",
+            "ku": "ڕێڕەوی ئەکادیمی لە زانستی کۆمپیوتەر",
+            "ar": "المسار الأكاديمي في علوم الحاسوب"
+          }
+        ],
+        "website_text": {
+          "en": "Scholarship website",
+          "ku": "ماڵپەڕی سکۆلەرشیپ",
+          "ar": "موقع المنحة"
+        }
+      }
+    }
+  },
+  "job_opportunity_notes": {
+    "purpose": "Use this section when you expand jobs later into title + description objects.",
+    "recommended_shape": {
+      "jobs": {
+        "en": [
+          {
+            "title": "Example job title",
+            "desc": "Example short description"
+          }
+        ],
+        "ar": [
+          {
+            "title": "",
+            "desc": ""
+          }
+        ],
+        "ku": [
+          {
+            "title": "",
+            "desc": ""
+          }
+        ]
+      }
+    },
+    "important_note": "Right now many entries in ug_data.json use jobs as plain strings, but uni-dept.js expects job.title and job.desc. So later you should convert jobs from string arrays into object arrays if you want job descriptions to display correctly."
+  },
+  "implementation_notes": [
+    "University and institute list pages already read from data/ug_data.json.",
+    "University detail page already reads colleges/departments from data/ug_data.json.",
+    "Institute detail page is still fully hardcoded and should later be rebuilt from ug_data.json or a separate institutes data file.",
+    "Institute department details page is still mostly placeholder content and hardcoded text.",
+    "Scholarships page and scholarship detail page are hardcoded and should later move into a scholarship JSON file if you want them fully dynamic.",
+    "index.html still has a visible <pre id=apiResult> and Firestore debug output that you probably want to remove before final deployment."
+  ]
+}
